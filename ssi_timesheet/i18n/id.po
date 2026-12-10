@@ -1,0 +1,1266 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_timesheet
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__name
+msgid "# Document"
+msgstr "No. Dokumen"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation__sheet_id
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_daily_summary__sheet_id
+msgid "# Sheet"
+msgstr "# Lembar"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__message_needaction
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__message_needaction
+msgid "Action Needed"
+msgstr "Perlu Tindakan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__active_approval_ids
+msgid "Active Approvals"
+msgstr "Persetujuan Aktif"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__active_approver_partner_ids
+msgid "Active Partners"
+msgstr "Mitra Aktif"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__active_approver_user_ids
+msgid "Active Users"
+msgstr "Pengguna Aktif"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__activity_ids
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__activity_state
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_timesheet
+#: model:res.groups,name:ssi_timesheet.timesheet_all_group
+msgid "All"
+msgstr "Semua"
+
+#. module: ssi_timesheet
+#: model:res.groups,name:ssi_timesheet.timesheet_direct_all_subordinate_group
+msgid "All Subordinate"
+msgstr "Semua Bawahan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__allowed_policy_template_ids
+msgid "Allowed Policy Templates"
+msgstr "Templat Kebijakan yang Diizinkan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation__amount
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_analysis__amount
+msgid "Amount"
+msgstr "Jumlah"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation_analysis__final_amount
+msgid "Amount actually used downstream: ``amount`` plus ``correction_amount``, summed from ``hr.timesheet_computation.final_amount``."
+msgstr "Jumlah yang benar-benar dipakai pada proses selanjutnya: ``amount`` ditambah ``correction_amount``, dijumlahkan dari ``hr.timesheet_computation.final_amount``."
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation__final_amount
+msgid "Amount actually used downstream: the computed ``amount`` plus the manual ``correction_amount``."
+msgstr "Jumlah yang benar-benar dipakai pada proses selanjutnya: ``amount`` hasil perhitungan ditambah ``correction_amount`` manual."
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__approval_template_id
+msgid "Approval Configuration"
+msgstr "Konfigurasi Persetujuan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__approval_template_id
+msgid "Approval Template"
+msgstr "Templat Persetujuan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__approval_ids
+msgid "Approvals"
+msgstr "Persetujuan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__approve_ok
+msgid ""
+"Approve policy\n"
+"\n"
+"* If active user can see and execute 'Approve' button"
+msgstr ""
+"Kebijakan setujui\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Setujui'"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__approved
+#: model:ir.model.fields.selection,name:ssi_timesheet.selection__hr_timesheet_computation_analysis__timesheet_state__done
+msgid "Approved"
+msgstr "Disetujui"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_timesheet
+#: model:ir.model,name:ssi_timesheet.model_hr_employee_base
+msgid "Basic Employee"
+msgstr "Karyawan Dasar"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__approve_ok
+msgid "Can Approve"
+msgstr "Dapat Menyetujui"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__cancel_ok
+msgid "Can Cancel"
+msgstr "Dapat Membatalkan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__confirm_ok
+msgid "Can Confirm"
+msgstr "Dapat Mengonfirmasi"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__done_ok
+msgid "Can Finished"
+msgstr "Dapat Diselesaikan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__manual_number_ok
+msgid "Can Input Manual Document Number"
+msgstr "Dapat Memasukkan Nomor Dokumen Manual"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__reject_ok
+msgid "Can Reject"
+msgstr "Dapat Menolak"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__restart_ok
+msgid "Can Restart"
+msgstr "Dapat Memulai Ulang"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__restart_approval_ok
+msgid "Can Restart Approval"
+msgstr "Dapat Memulai Ulang Persetujuan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__open_ok
+msgid "Can Start"
+msgstr "Dapat Memulai"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.generate_timesheet_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.timesheet_summary_report_view_form
+msgid "Cancel"
+msgstr "Batal"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__cancel_reason_id
+msgid "Cancel Reason"
+msgstr "Alasan Pembatalan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__cancel_ok
+msgid ""
+"Cancel policy\n"
+"\n"
+"* If active user can see and execute 'Cancel' button"
+msgstr ""
+"Kebijakan batal\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Batal'"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields.selection,name:ssi_timesheet.selection__hr_timesheet__state__cancel
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation__code
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__code
+msgid "Code"
+msgstr "Kode"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__company_id
+#: model:res.groups,name:ssi_timesheet.timesheet_company_group
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__company_partner_id
+msgid "Company Partner"
+msgstr "Mitra Perusahaan"
+
+#. module: ssi_timesheet
+#: model:res.groups,name:ssi_timesheet.timesheet_company_child_group
+msgid "Company and All Child Companies"
+msgstr "Perusahaan dan Semua Anak Perusahaan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__company_id
+msgid ""
+"Company that own the document\n"
+"\n"
+"* Automatically filled with user's company.\n"
+"  Default company can be changed"
+msgstr ""
+"Perusahaan pemilik dokumen\n"
+"\n"
+"* Terisi otomatis dengan perusahaan pengguna.\n"
+"  Perusahaan bawaan dapat diubah"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_item_view_form
+msgid "Computation"
+msgstr "Perhitungan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_analysis__item_id
+msgid "Computation Item"
+msgstr "Butir Perhitungan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__computation_ids
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_view_form
+msgid "Computations"
+msgstr "Perhitungan"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_view_form
+msgid "Compute"
+msgstr "Hitung"
+
+#. module: ssi_timesheet
+#: model:ir.actions.server,name:ssi_timesheet.hr_timesheet_server_action_batch_daily_summary
+msgid "Compute Daily Summary"
+msgstr "Hitung Ringkasan Harian"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__confirm_ok
+msgid ""
+"Confirm policy\n"
+"\n"
+"* If active user can see and execute 'Confirm' button"
+msgstr ""
+"Kebijakan konfirmasi\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Konfirmasi'"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation__correction_amount
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_analysis__correction_amount
+msgid "Correction Amount"
+msgstr "Jumlah Koreksi"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_generate_timesheet__create_uid
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__create_uid
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation__create_uid
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__create_uid
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_daily_summary__create_uid
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_summary_report__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_generate_timesheet__create_date
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__create_date
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation__create_date
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__create_date
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_daily_summary__create_date
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_summary_report__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__daily_summary_ids
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_view_form
+msgid "Daily Summary"
+msgstr "Ringkasan Harian"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_daily_summary__date
+msgid "Date"
+msgstr "Tanggal"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_generate_timesheet__date_end
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__date_end
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_analysis__date_end
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_summary_report__date_end
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_view_search
+msgid "Date End"
+msgstr "Tanggal Selesai"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date End: 01"
+msgstr "Tanggal Selesai: 01"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date End: 02"
+msgstr "Tanggal Selesai: 02"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date End: 03"
+msgstr "Tanggal Selesai: 03"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date End: 04"
+msgstr "Tanggal Selesai: 04"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date End: 05"
+msgstr "Tanggal Selesai: 05"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date End: 06"
+msgstr "Tanggal Selesai: 06"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date End: 07"
+msgstr "Tanggal Selesai: 07"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date End: 08"
+msgstr "Tanggal Selesai: 08"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date End: 09"
+msgstr "Tanggal Selesai: 09"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date End: 10"
+msgstr "Tanggal Selesai: 10"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date End: 11"
+msgstr "Tanggal Selesai: 11"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date End: 12"
+msgstr "Tanggal Selesai: 12"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_generate_timesheet__date_start
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__date_start
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_analysis__date_start
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_summary_report__date_start
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_view_search
+msgid "Date Start"
+msgstr "Tanggal Mulai"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date Start: 01"
+msgstr "Tanggal Mulai: 01"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date Start: 02"
+msgstr "Tanggal Mulai: 02"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date Start: 03"
+msgstr "Tanggal Mulai: 03"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date Start: 04"
+msgstr "Tanggal Mulai: 04"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date Start: 05"
+msgstr "Tanggal Mulai: 05"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date Start: 06"
+msgstr "Tanggal Mulai: 06"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date Start: 07"
+msgstr "Tanggal Mulai: 07"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date Start: 08"
+msgstr "Tanggal Mulai: 08"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date Start: 09"
+msgstr "Tanggal Mulai: 09"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date Start: 10"
+msgstr "Tanggal Mulai: 10"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date Start: 11"
+msgstr "Tanggal Mulai: 11"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Date Start: 12"
+msgstr "Tanggal Mulai: 12"
+
+#. module: ssi_timesheet
+#: code:addons/ssi_timesheet/models/hr_timesheet.py:0
+#, python-format
+msgid "Date end with the same employee can't overlap"
+msgstr "Tanggal selesai untuk karyawan yang sama tidak boleh tumpang tindih"
+
+#. module: ssi_timesheet
+#: code:addons/ssi_timesheet/models/hr_timesheet.py:0
+#, python-format
+msgid "Date start with the same employee can't overlap"
+msgstr "Tanggal mulai untuk karyawan yang sama tidak boleh tumpang tindih"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__department_id
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_analysis__department_id
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Department"
+msgstr "Departemen"
+
+#. module: ssi_timesheet
+#: model:res.groups,name:ssi_timesheet.timesheet_direct_subordinate_group
+msgid "Direct Subordinate"
+msgstr "Bawahan Langsung"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_employee_base__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_generate_timesheet__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_analysis__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_daily_summary__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_summary_report__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet.field_report_ssi_timesheet_timesheet_summary_xlsx__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields.selection,name:ssi_timesheet.selection__hr_timesheet__state__done
+msgid "Done"
+msgstr "Selesai"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__done_ok
+msgid ""
+"Done policy\n"
+"\n"
+"* If active user can see and execute 'Done' button"
+msgstr ""
+"Kebijakan selesai\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Selesai'"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields.selection,name:ssi_timesheet.selection__hr_timesheet__state__draft
+msgid "Draft"
+msgstr "Draf"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_generate_timesheet__employee_ids
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__employee_id
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_analysis__employee_id
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_view_tree
+msgid "Employee"
+msgstr "Karyawan"
+
+#. module: ssi_timesheet
+#: code:addons/ssi_timesheet/wizards/generate_timesheet.py:0
+#, python-format
+msgid "Employee %s must be linked to a user."
+msgstr "Karyawan %s harus terhubung dengan pengguna."
+
+#. module: ssi_timesheet
+#: code:addons/ssi_timesheet/wizards/generate_timesheet.py:0
+#, python-format
+msgid "Employee %s must have working schedule."
+msgstr "Karyawan %s harus memiliki jadwal kerja."
+
+#. module: ssi_timesheet
+#: code:addons/ssi_timesheet/reports/timesheet_summary_xlsx.py:0
+#, python-format
+msgid "Employee Name"
+msgstr "Nama Karyawan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__employee_partner_id
+msgid "Employee Partner"
+msgstr "Mitra Karyawan"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Empty"
+msgstr "Kosong"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_view_tree
+msgid "End date"
+msgstr "Tanggal selesai"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__employee_partner_id
+msgid "Enter here the private address of the employee, not the one linked to your company."
+msgstr "Masukkan di sini alamat pribadi karyawan, bukan alamat yang terhubung dengan perusahaan Anda."
+
+#. module: ssi_timesheet
+#: code:addons/ssi_timesheet/models/hr_timesheet_computation_item.py:0
+#, python-format
+msgid ""
+"Error evaluating conditions.\n"
+" %s"
+msgstr ""
+"Kesalahan saat mengevaluasi kondisi.\n"
+" %s"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.timesheet_summary_report_view_form
+msgid "Export XLSX"
+msgstr "Ekspor XLSX"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation__final_amount
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_analysis__final_amount
+msgid "Final Amount"
+msgstr "Jumlah Akhir"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__activity_type_icon
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation_item__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome, mis. fa-tasks"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.generate_timesheet_view_form
+msgid "Generate"
+msgstr "Buat"
+
+#. module: ssi_timesheet
+#: model:ir.actions.act_window,name:ssi_timesheet.generate_timesheet_action
+#: model:ir.model,name:ssi_timesheet.model_hr_generate_timesheet
+#: model:ir.ui.menu,name:ssi_timesheet.menu_generate_timesheet
+#: model:res.groups,name:ssi_timesheet.hr_timesheet_generate_timesheet_group
+msgid "Generate Timesheet"
+msgstr "Buat Lembar Waktu"
+
+#. module: ssi_timesheet
+#: model:ir.model,name:ssi_timesheet.model_hr_timesheet_daily_summary
+msgid "HR Timesheet Daily Summary"
+msgstr "Ringkasan Harian Lembar Waktu SDM"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_employee_base__id
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_generate_timesheet__id
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__id
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation__id
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_analysis__id
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__id
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_daily_summary__id
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_summary_report__id
+#: model:ir.model.fields,field_description:ssi_timesheet.field_report_ssi_timesheet_timesheet_summary_xlsx__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__activity_exception_icon
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation_item__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menandai aktivitas pengecualian."
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__message_needaction
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__message_unread
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation_item__message_needaction
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation_item__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__message_has_error
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation_item__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan mengalami kesalahan pengiriman."
+
+#. module: ssi_timesheet
+#: model:ir.model.fields.selection,name:ssi_timesheet.selection__hr_timesheet__state__open
+msgid "In Progress"
+msgstr "Dalam Proses"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__message_is_follower
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation__item_id
+msgid "Item"
+msgstr "Butir"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__job_id
+msgid "Job Position"
+msgstr "Jabatan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_analysis__job_id
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Job Title"
+msgstr "Jabatan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_employee_base____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_generate_timesheet____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_analysis____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_daily_summary____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_summary_report____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet.field_report_ssi_timesheet_timesheet_summary_xlsx____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_generate_timesheet__write_uid
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__write_uid
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation__write_uid
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__write_uid
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_daily_summary__write_uid
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_summary_report__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_generate_timesheet__write_date
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__write_date
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation__write_date
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__write_date
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_daily_summary__write_date
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_summary_report__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__manager_id
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_analysis__parent_id
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Manager"
+msgstr "Manajer"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation_analysis__correction_amount
+msgid "Manual correction applied on top of the computed amount, summed from ``hr.timesheet_computation.correction_amount``."
+msgstr "Koreksi manual yang ditambahkan di atas jumlah hasil perhitungan, dijumlahkan dari ``hr.timesheet_computation.correction_amount``."
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation__correction_amount
+msgid "Manual correction applied on top of the computed amount. Negative values are allowed, to reduce the computed amount for a single exceptional line without editing the item formula shared by every employee."
+msgstr "Koreksi manual yang ditambahkan di atas jumlah hasil perhitungan. Nilai negatif diperbolehkan, untuk mengurangi jumlah hasil perhitungan pada satu baris yang bersifat pengecualian tanpa mengubah rumus butir yang dipakai bersama oleh seluruh karyawan."
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__manual_number_ok
+msgid ""
+"Manual number assignment policy\n"
+"\n"
+"* If active user can edit document number"
+msgstr ""
+"Kebijakan penetapan nomor manual\n"
+"\n"
+"* Jika pengguna aktif dapat mengubah nomor dokumen"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation_item__active
+msgid ""
+"Master data status\n"
+"\n"
+"* Inactive data can not be selected when creating new transaction\n"
+"* Transaction with inactive master data can still be viewed\n"
+"* Set master data as inactive if master data no longger needed,\n"
+"but master data already used on transaction"
+msgstr ""
+"Status data master\n"
+"\n"
+"* Data tidak aktif tidak dapat dipilih saat membuat transaksi baru\n"
+"* Transaksi dengan data master tidak aktif masih dapat dilihat\n"
+"* Jadikan data master tidak aktif jika data master tidak lagi diperlukan,\n"
+"tetapi data master sudah dipakai pada transaksi"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation__code
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation_item__code
+msgid ""
+"Master data unique identifier.\n"
+"\n"
+"* Fill with '/' if You do not need unique identifier\n"
+"* Click 'Generate Code' button to automatically assign code.\n"
+"  Sequence template mush be set to perform this action\n"
+"  Only master data with '/' code will be assign automatic code"
+msgstr ""
+"Pengenal unik data master.\n"
+"\n"
+"* Isi dengan '/' jika Anda tidak memerlukan pengenal unik\n"
+"* Klik tombol 'Buat Kode' untuk menetapkan kode secara otomatis.\n"
+"  Templat urutan harus diatur untuk melakukan tindakan ini\n"
+"  Hanya data master dengan kode '/' yang akan mendapat kode otomatis"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__message_has_error
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__message_ids
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__need_validation
+msgid "Need Validation"
+msgstr "Perlu Validasi"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields.selection,name:ssi_timesheet.selection__hr_timesheet_computation_analysis__timesheet_state__new
+msgid "New"
+msgstr "Baru"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__activity_summary
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__activity_type_id
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__next_approval_ids
+msgid "Next Approvals"
+msgstr "Persetujuan Berikutnya"
+
+#. module: ssi_timesheet
+#: code:addons/ssi_timesheet/reports/timesheet_summary_xlsx.py:0
+#, python-format
+msgid "No"
+msgstr "No."
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__note
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah kesalahan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__message_needaction_counter
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation_item__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__message_has_error_counter
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation_item__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__message_unread_counter
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation_item__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_summary_report__date_end
+msgid "Only timesheets ending on or before this date are included."
+msgstr "Hanya lembar waktu yang berakhir pada atau sebelum tanggal ini yang disertakan."
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_summary_report__date_start
+msgid "Only timesheets starting on or after this date are included."
+msgstr "Hanya lembar waktu yang dimulai pada atau setelah tanggal ini yang disertakan."
+
+#. module: ssi_timesheet
+#: model:ir.model.fields.selection,name:ssi_timesheet.selection__hr_timesheet_computation_analysis__timesheet_state__draft
+msgid "Open"
+msgstr "Terbuka"
+
+#. module: ssi_timesheet
+#: code:addons/ssi_timesheet/reports/timesheet_summary_xlsx.py:0
+#, python-format
+msgid "Period: %s s/d %s"
+msgstr "Periode: %s s/d %s"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__policy_template_id
+msgid "Policy Template"
+msgstr "Templat Kebijakan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__python_code
+msgid "Python Code"
+msgstr "Kode Python"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__reject_ok
+msgid ""
+"Reject policy\n"
+"\n"
+"* If active user can see and execute 'Reject' button"
+msgstr ""
+"Kebijakan tolak\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Tolak'"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__rejected
+#: model:ir.model.fields.selection,name:ssi_timesheet.selection__hr_timesheet__state__reject
+msgid "Rejected"
+msgstr "Ditolak"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_view_form
+msgid "Reload"
+msgstr "Muat Ulang"
+
+#. module: ssi_timesheet
+#: model:ir.ui.menu,name:ssi_timesheet.reporting_menu
+msgid "Reportings"
+msgstr "Laporan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__user_id
+msgid "Responsible"
+msgstr "Penanggung Jawab"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__activity_user_id
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna Penanggung Jawab"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__restart_approval_ok
+msgid ""
+"Restart approval policy\n"
+"\n"
+"* If active user can see and execute 'Restart Approval' button"
+msgstr ""
+"Kebijakan mulai ulang persetujuan\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Mulai Ulang Persetujuan'"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__restart_ok
+msgid ""
+"Restart policy\n"
+"\n"
+"* If active user can see and execute 'Restart' button"
+msgstr ""
+"Kebijakan mulai ulang\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Mulai Ulang'"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__reviewer_id
+msgid "Reviewer"
+msgstr "Pemeriksa"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Row Grouping"
+msgstr "Pengelompokan Baris"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation__sequence
+msgid "Sequence"
+msgstr "Urutan"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_view_tree
+msgid "Start Date"
+msgstr "Tanggal mulai"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__open_ok
+msgid ""
+"Start policy\n"
+"\n"
+"* If active user can see and execute 'Start' button"
+msgstr ""
+"Kebijakan mulai\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Mulai'"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__state
+msgid "State"
+msgstr "Status"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__activity_state
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation_item__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tanggal jatuh tempo sudah terlewat\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Direncanakan: Aktivitas mendatang."
+
+#. module: ssi_timesheet
+#: code:addons/ssi_timesheet/reports/timesheet_summary_xlsx.py:0
+#, python-format
+msgid "TIMESHEET SUMMARY"
+msgstr "RINGKASAN LEMBAR WAKTU"
+
+#. module: ssi_timesheet
+#: model:ir.model,name:ssi_timesheet.model_hr_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_analysis__timesheet_id
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Timesheet"
+msgstr "Lembar Waktu"
+
+#. module: ssi_timesheet
+#: model:ir.model,name:ssi_timesheet.model_hr_timesheet_computation
+msgid "Timesheet Computation"
+msgstr "Perhitungan Lembar Waktu"
+
+#. module: ssi_timesheet
+#: model:ir.actions.act_window,name:ssi_timesheet.hr_timesheet_computation_analysis_action
+#: model:ir.model,name:ssi_timesheet.model_hr_timesheet_computation_analysis
+#: model:ir.ui.menu,name:ssi_timesheet.hr_timesheet_computation_analysis_menu
+#: model:res.groups,name:ssi_timesheet.hr_timesheet_computation_analysis_group
+msgid "Timesheet Computation Analysis"
+msgstr "Analisis Perhitungan Lembar Waktu"
+
+#. module: ssi_timesheet
+#: model:ir.model,name:ssi_timesheet.model_hr_timesheet_computation_item
+#: model:res.groups,name:ssi_timesheet.hr_timesheet_computation_item_group
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_timesheet_computation_analysis_view_search
+msgid "Timesheet Computation Item"
+msgstr "Butir Perhitungan Lembar Waktu"
+
+#. module: ssi_timesheet
+#: model:ir.actions.act_window,name:ssi_timesheet.hr_timesheet_computation_item_action
+#: model:ir.ui.menu,name:ssi_timesheet.hr_timesheet_computation_item_menu
+msgid "Timesheet Computation Items"
+msgstr "Butir Perhitungan Lembar Waktu"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_employee__timesheet_computation_ids
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_employee_base__timesheet_computation_ids
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_employee_public__timesheet_computation_ids
+msgid "Timesheet Computations"
+msgstr "Perhitungan Lembar Waktu"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.hr_employee_view_form
+msgid "Timesheet Settings"
+msgstr "Pengaturan Lembar Waktu"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_analysis__timesheet_state
+msgid "Timesheet State"
+msgstr "Status Lembar Waktu"
+
+#. module: ssi_timesheet
+#: code:addons/ssi_timesheet/reports/timesheet_summary_xlsx.py:0
+#: model:ir.actions.act_window,name:ssi_timesheet.timesheet_summary_report_action
+#: model:ir.ui.menu,name:ssi_timesheet.menu_timesheet_summary_report
+#, python-format
+msgid "Timesheet Summary"
+msgstr "Ringkasan Lembar Waktu"
+
+#. module: ssi_timesheet
+#: model:ir.model,name:ssi_timesheet.model_hr_timesheet_summary_report
+#: model:res.groups,name:ssi_timesheet.hr_timesheet_summary_report_group
+msgid "Timesheet Summary Report"
+msgstr "Laporan Ringkasan Lembar Waktu"
+
+#. module: ssi_timesheet
+#: model:ir.actions.report,name:ssi_timesheet.action_report_timesheet_summary_xlsx
+msgid "Timesheet Summary XLSX"
+msgstr "Ringkasan Lembar Waktu XLSX"
+
+#. module: ssi_timesheet
+#: model:ir.model,name:ssi_timesheet.model_report_ssi_timesheet_timesheet_summary_xlsx
+msgid "Timesheet Summary XLSX Report"
+msgstr "Laporan Ringkasan Lembar Waktu XLSX"
+
+#. module: ssi_timesheet
+#: code:addons/ssi_timesheet/wizards/generate_timesheet.py:0
+#, python-format
+msgid "Timesheet already exists for %s."
+msgstr "Lembar waktu untuk %s sudah ada."
+
+#. module: ssi_timesheet
+#: model:ir.actions.act_window,name:ssi_timesheet.hr_timesheet_action
+#: model:ir.module.category,name:ssi_timesheet.hr_timesheet_data_ownership_module_category
+#: model:ir.module.category,name:ssi_timesheet.hr_timesheet_module_category
+#: model:ir.ui.menu,name:ssi_timesheet.menu_hr_timesheet
+#: model:ir.ui.menu,name:ssi_timesheet.menu_hr_timesheet_configuration
+#: model:ir.ui.menu,name:ssi_timesheet.timesheet_menu
+msgid "Timesheets"
+msgstr "Lembar Waktu"
+
+#. module: ssi_timesheet
+#: code:addons/ssi_timesheet/reports/timesheet_summary_xlsx.py:0
+#, python-format
+msgid "Total"
+msgstr "Total"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__name
+msgid ""
+"Transaction/document number\n"
+"\n"
+"* Unique indentifer of transaction\n"
+"* Leave '/' to automatically generate number\n"
+"* Change '/' into any number/identifier to manually assign number.\n"
+"  Manual number assignment can be done in 'Draft' state\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign number.\n"
+"* Transaction with number other than '/' can not be deleted."
+msgstr ""
+"Nomor transaksi/dokumen\n"
+"\n"
+"* Pengenal unik transaksi\n"
+"* Biarkan '/' untuk membuat nomor secara otomatis\n"
+"* Ubah '/' menjadi nomor/pengenal apa pun untuk menetapkan nomor secara manual.\n"
+"  Penetapan nomor manual dapat dilakukan pada status 'Draf'\n"
+"  Hanya pengguna dengan kebijakan 'Dapat Memasukkan Nomor Dokumen Manual' yang dapat menetapkan nomor secara manual.\n"
+"* Transaksi dengan nomor selain '/' tidak dapat dihapus."
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation_item__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada catatan."
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__message_unread
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__message_unread
+msgid "Unread Messages"
+msgstr "Pesan yang Belum Dibaca"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan yang Belum Dibaca"
+
+#. module: ssi_timesheet
+#: model:res.groups,name:ssi_timesheet.hr_timesheet_user_group
+msgid "User"
+msgstr "Pengguna"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__user_id
+msgid ""
+"User that responsible for document\n"
+"\n"
+"* Create user can be different with responsible user\n"
+"* Automatically filled with user that initiate document creation.\n"
+"  Default responsible can be changed."
+msgstr ""
+"Pengguna yang bertanggung jawab atas dokumen\n"
+"\n"
+"* Pengguna pembuat dapat berbeda dengan pengguna penanggung jawab\n"
+"* Terisi otomatis dengan pengguna yang memulai pembuatan dokumen.\n"
+"  Penanggung jawab bawaan dapat diubah."
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__reviewer_id
+msgid ""
+"User that responsible to review document\n"
+"\n"
+"* Unless it configured to approve reviewer does not equal to approver"
+msgstr ""
+"Pengguna yang bertanggung jawab memeriksa dokumen\n"
+"\n"
+"* Kecuali dikonfigurasi untuk menyetujui, pemeriksa tidak sama dengan penyetuju"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__active_approver_user_ids
+msgid "Users that can approve/reject document"
+msgstr "Pengguna yang dapat menyetujui/menolak dokumen"
+
+#. module: ssi_timesheet
+#: model:res.groups,name:ssi_timesheet.hr_timesheet_validator_group
+msgid "Validator"
+msgstr "Validator"
+
+#. module: ssi_timesheet
+#: model:res.groups,name:ssi_timesheet.hr_timesheet_viewer_group
+msgid "Viewer"
+msgstr "Peninjau"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields.selection,name:ssi_timesheet.selection__hr_timesheet_computation_analysis__timesheet_state__confirm
+msgid "Waiting Approval"
+msgstr "Menunggu Persetujuan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields.selection,name:ssi_timesheet.selection__hr_timesheet__state__confirm
+msgid "Waiting for Approval"
+msgstr "Menunggu Persetujuan"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet__website_message_ids
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_timesheet_computation_item__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet__website_message_ids
+#: model:ir.model.fields,help:ssi_timesheet.field_hr_timesheet_computation_item__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_timesheet
+#: model:ir.model.fields,field_description:ssi_timesheet.field_hr_generate_timesheet__working_schedule_id
+msgid "Working Schedule"
+msgstr "Jadwal Kerja"
+
+#. module: ssi_timesheet
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.generate_timesheet_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet.timesheet_summary_report_view_form
+msgid "or"
+msgstr "atau"
