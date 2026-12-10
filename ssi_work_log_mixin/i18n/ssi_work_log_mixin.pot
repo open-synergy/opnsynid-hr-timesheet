@@ -464,6 +464,13 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr ""
 
 #. module: ssi_work_log_mixin
+#: model:ir.model.fields,help:ssi_work_log_mixin.field_hr_work_log__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_work_log_mixin
 #: model_terms:ir.ui.view,arch_db:ssi_work_log_mixin.view_hr_project_work_log_analysis_search
 #: model_terms:ir.ui.view,arch_db:ssi_work_log_mixin.view_hr_work_log_analysis_search
 msgid "Group By"
@@ -682,6 +689,16 @@ msgstr ""
 #: model:ir.model.fields,help:ssi_work_log_mixin.field_hr_work_log__message_unread_counter
 #: model:ir.model.fields,help:ssi_work_log_mixin.field_hr_work_log_tag__message_unread_counter
 msgid "Number of unread messages"
+msgstr ""
+
+#. module: ssi_work_log_mixin
+#: model:ir.model.fields,help:ssi_work_log_mixin.field_hr_work_log__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
 msgstr ""
 
 #. module: ssi_work_log_mixin
@@ -971,6 +988,16 @@ msgstr ""
 #: model:ir.module.category,name:ssi_work_log_mixin.hr_work_log_data_ownership_module_category
 #: model:ir.module.category,name:ssi_work_log_mixin.hr_work_log_module_category
 msgid "Work log"
+msgstr ""
+
+#. module: ssi_work_log_mixin
+#: model:ir.model.fields,help:ssi_work_log_mixin.field_hr_work_log__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
 
 #. module: ssi_work_log_mixin
