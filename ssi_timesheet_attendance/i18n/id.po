@@ -1,0 +1,1514 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_timesheet_attendance
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_employee.py:0
+#, python-format
+msgid ""
+"\n"
+"            Context: Sign in from employee data\n"
+"            Database ID: %s\n"
+"            Problem: No active timesheet\n"
+"            Solution: Create timesheet\n"
+"            "
+msgstr ""
+"\n"
+"            Konteks: Absen masuk dari data karyawan\n"
+"            ID Basis Data: %s\n"
+"            Masalah: Tidak ada lembar waktu aktif\n"
+"            Solusi: Buat lembar waktu\n"
+"            "
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_employee.py:0
+#, python-format
+msgid ""
+"\n"
+"            Context: Sign out from employee data\n"
+"            Database ID: %s\n"
+"            Problem: No active timesheet\n"
+"            Solution: Create timesheet\n"
+"            "
+msgstr ""
+"\n"
+"            Konteks: Absen keluar dari data karyawan\n"
+"            ID Basis Data: %s\n"
+"            Masalah: Tidak ada lembar waktu aktif\n"
+"            Solusi: Buat lembar waktu\n"
+"            "
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_timesheet.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Create schedules\n"
+"Database ID: %s\n"
+"Problem: Schedules are still used by other documents - %s\n"
+"Solution: Cancel or delete those documents first, then create the schedules again\n"
+msgstr ""
+"\n"
+"Konteks: Buat jadwal\n"
+"ID Basis Data: %s\n"
+"Masalah: Jadwal masih digunakan oleh dokumen lain - %s\n"
+"Solusi: Batalkan atau hapus dokumen tersebut terlebih dahulu, lalu buat jadwal kembali\n"
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_timesheet.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Create schedules\n"
+"Database ID: %s\n"
+"Problem: Schedules can only be created while the timesheet is Draft or In Progress\n"
+"Solution: Do not rebuild the schedules of a timesheet in state %s\n"
+msgstr ""
+"\n"
+"Konteks: Buat jadwal\n"
+"ID Basis Data: %s\n"
+"Masalah: Jadwal hanya dapat dibuat saat lembar waktu berstatus Draf atau Dalam Proses\n"
+"Solusi: Jangan membangun ulang jadwal lembar waktu yang berstatus %s\n"
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_timesheet_attendance_schedule.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Determine the timesheet for an attendance schedule\n"
+"Database ID: %s\n"
+"Problem: No timesheet of employee %s covers the schedule date %s\n"
+"Solution: Create a timesheet whose date range includes %s\n"
+msgstr ""
+"\n"
+"Konteks: Menentukan lembar waktu untuk jadwal absensi\n"
+"ID Basis Data: %s\n"
+"Masalah: Tidak ada lembar waktu karyawan %s yang mencakup tanggal jadwal %s\n"
+"Solusi: Buat lembar waktu yang rentang tanggalnya mencakup %s\n"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__pattern_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__pattern_id
+msgid "# Pattern"
+msgstr "# Pola"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__sheet_id
+msgid "# Timesheet"
+msgstr "# Lembar Waktu"
+
+#. module: ssi_timesheet_attendance
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.res_config_settings_view_form
+msgid ""
+"<span class=\"fa fa-lg fa-building-o\" title=\"Values set here are company-"
+"specific.\" groups=\"base.group_multi_company\"/>"
+msgstr "<span class=\"fa fa-lg fa-building-o\" title=\"Nilai yang diatur di sini bersifat khusus perusahaan.\" groups=\"base.group_multi_company\"/>"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_timesheet_attendance_schedule__state__absence
+msgid "Absence"
+msgstr "Tidak Hadir"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_in_accuracy
+msgid ""
+"Accuracy of the check-in location reading, in meters, as reported by the "
+"device. 0.0 when no geolocation reading was taken."
+msgstr "Akurasi pembacaan lokasi absen masuk, dalam meter, sebagaimana dilaporkan oleh perangkat. 0.0 bila tidak ada pembacaan geolokasi."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_out_accuracy
+msgid ""
+"Accuracy of the check-out location reading, in meters, as reported by the "
+"device. 0.0 when no geolocation reading was taken."
+msgstr "Akurasi pembacaan lokasi absen keluar, dalam meter, sebagaimana dilaporkan oleh perangkat. 0.0 bila tidak ada pembacaan geolokasi."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__message_needaction
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__message_needaction
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_needaction
+msgid "Action Needed"
+msgstr "Perlu Tindakan"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__active
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__active
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee__active_timesheet_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_base__active_timesheet_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_public__active_timesheet_id
+msgid "Active Timesheet"
+msgstr "Lembar Waktu Aktif"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__activity_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__activity_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__activity_state
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__activity_state
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_timesheet_attendance
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_timesheet_view_attendance_form
+msgid "Atendance Schedules"
+msgstr "Jadwal Absensi"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.ui.menu,name:ssi_timesheet_attendance.menu_hr_attendance_configuration
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_employee_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_timesheet_view_attendance_form
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.res_config_settings_view_form
+msgid "Attendance"
+msgstr "Absensi"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.actions.act_window,name:ssi_timesheet_attendance.hr_attendance_location_action
+#: model:ir.model,name:ssi_timesheet_attendance.model_hr_attendance_location
+#: model:res.groups,name:ssi_timesheet_attendance.hr_attendance_location_group
+msgid "Attendance Location"
+msgstr "Lokasi Absensi"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.ui.menu,name:ssi_timesheet_attendance.hr_attendance_location_menu
+msgid "Attendance Locations"
+msgstr "Lokasi Absensi"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.actions.act_window,name:ssi_timesheet_attendance.hr_attendance_reason_action
+#: model:ir.model,name:ssi_timesheet_attendance.model_hr_attendance_reason
+#: model:res.groups,name:ssi_timesheet_attendance.hr_attendance_reason_group
+msgid "Attendance Reason"
+msgstr "Alasan Absensi"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.ui.menu,name:ssi_timesheet_attendance.hr_attendance_reason_menu
+msgid "Attendance Reasons"
+msgstr "Alasan Absensi"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet__schedule_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__schedule_id
+msgid "Attendance Schedule"
+msgstr "Jadwal Absensi"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model,name:ssi_timesheet_attendance.model_hr_attendance_schedule_pattern
+#: model:res.groups,name:ssi_timesheet_attendance.attendance_schedule_pattern_group
+msgid "Attendance Schedule Pattern"
+msgstr "Pola Jadwal Absensi"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model,name:ssi_timesheet_attendance.model_hr_attendance_schedule_pattern_line
+msgid "Attendance Schedule Pattern - Line"
+msgstr "Pola Jadwal Absensi - Baris"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model,name:ssi_timesheet_attendance.model_hr_attendance_schedule_pattern_date
+msgid "Attendance Schedule Pattern - Special Date"
+msgstr "Pola Jadwal Absensi - Tanggal Khusus"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.actions.act_window,name:ssi_timesheet_attendance.hr_attendance_schedule_pattern_action
+#: model:ir.ui.menu,name:ssi_timesheet_attendance.hr_attendance_schedule_pattern_menu
+msgid "Attendance Schedule Patterns"
+msgstr "Pola Jadwal Absensi"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee__attendance_status
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_base__attendance_status
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_public__attendance_status
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet__attendance_status
+msgid "Attendance Status"
+msgstr "Status Absensi"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__pattern_id
+msgid ""
+"Attendance schedule pattern this slot was generated from. Empty for a slot "
+"that comes from another source. Kept only as a trace."
+msgstr "Pola jadwal absensi tempat slot ini dibuat. Kosong untuk slot yang berasal dari sumber lain. Disimpan hanya sebagai jejak."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_timesheet__schedule_pattern_id
+msgid ""
+"Attendance schedule pattern used to generate the schedule when Schedule "
+"Source is Pattern."
+msgstr "Pola jadwal absensi yang digunakan untuk membuat jadwal saat Sumber Jadwal adalah Pola."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee__attendance_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_base__attendance_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_public__attendance_ids
+msgid "Attendance(s)"
+msgstr "Absensi"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.actions.act_window,name:ssi_timesheet_attendance.hr_timesheet_attendance_action
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet__attendance_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__attendance_ids
+#: model:ir.ui.menu,name:ssi_timesheet_attendance.hr_timesheet_attendance_menu
+msgid "Attendances"
+msgstr "Absensi"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model,name:ssi_timesheet_attendance.model_hr_employee_base
+msgid "Basic Employee"
+msgstr "Karyawan Dasar"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__date
+msgid "Calendar date this exception applies to. Unique per pattern."
+msgstr "Tanggal kalender yang berlaku untuk pengecualian ini. Unik per pola."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_date
+msgid "Check Date"
+msgstr "Tanggal Absen"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_in
+msgid "Check In"
+msgstr "Absen Masuk"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_in_accuracy
+msgid "Check In Accuracy"
+msgstr "Akurasi Absen Masuk"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_company__checkin_buffer
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_config_settings__checkin_buffer
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.res_config_settings_view_form
+msgid "Check In Buffer"
+msgstr "Toleransi Absen Masuk"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_in_latitude
+msgid "Check In Latitude"
+msgstr "Lintang Absen Masuk"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_in_location_id
+msgid "Check In Location"
+msgstr "Lokasi Absen Masuk"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_in_longitude
+msgid "Check In Longitude"
+msgstr "Bujur Absen Masuk"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_company__check_in_reason_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_config_settings__check_in_reason_id
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.res_config_settings_view_form
+msgid "Check In Reason"
+msgstr "Alasan Absen Masuk"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_out
+msgid "Check Out"
+msgstr "Absen Keluar"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_out_accuracy
+msgid "Check Out Accuracy"
+msgstr "Akurasi Absen Keluar"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_company__checkout_buffer
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_config_settings__checkout_buffer
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.res_config_settings_view_form
+msgid "Check Out Buffer"
+msgstr "Toleransi Absen Keluar"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_out_latitude
+msgid "Check Out Latitude"
+msgstr "Lintang Absen Keluar"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_out_location_id
+msgid "Check Out Location"
+msgstr "Lokasi Absen Keluar"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_out_longitude
+msgid "Check Out Longitude"
+msgstr "Bujur Absen Keluar"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_company__check_out_reason_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_config_settings__check_out_reason_id
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.res_config_settings_view_form
+msgid "Check Out Reason"
+msgstr "Alasan Absen Keluar"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__code
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__code
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__code
+msgid "Code"
+msgstr "Kode"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model,name:ssi_timesheet_attendance.model_res_company
+msgid "Companies"
+msgstr "Perusahaan"
+
+#. module: ssi_timesheet_attendance
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_timesheet_view_attendance_form
+msgid "Compute Schedules. Are you sure?"
+msgstr "Hitung Jadwal. Apakah Anda yakin?"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model,name:ssi_timesheet_attendance.model_res_config_settings
+msgid "Config Settings"
+msgstr "Pengaturan Konfigurasi"
+
+#. module: ssi_timesheet_attendance
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_timesheet_view_attendance_form
+msgid "Create Schedules"
+msgstr "Buat Jadwal"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__by_system
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_attendance_reason_view_search
+msgid "Created By System"
+msgstr "Dibuat oleh Sistem"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__create_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__create_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__create_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__create_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__create_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__create_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__create_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__create_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__create_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__create_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__create_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__create_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__date
+msgid "Date"
+msgstr "Tanggal"
+
+#. module: ssi_timesheet_attendance
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_timesheet_attendance_view_search
+msgid "Date <> Check In"
+msgstr "Tanggal <> Absen Masuk"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__date_end
+msgid "Date End"
+msgstr "Tanggal Selesai"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__date_start
+msgid "Date Start"
+msgstr "Tanggal Mulai"
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_timesheet_attendance_schedule.py:0
+#, python-format
+msgid "Date Start on Attendance Schedule MUST be in TIME SHEET range ..."
+msgstr "Tanggal Mulai pada Jadwal Absensi HARUS berada dalam rentang LEMBAR WAKTU ..."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_date
+msgid "Date is not the same as check in"
+msgstr "Tanggal tidak sama dengan absen masuk"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_company__default_schedule_pattern_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_config_settings__schedule_pattern_id
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.res_config_settings_view_form
+msgid "Default Schedule Pattern"
+msgstr "Pola Jadwal Bawaan"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_company__default_schedule_source
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_config_settings__schedule_source
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.res_config_settings_view_form
+msgid "Default Schedule Source"
+msgstr "Sumber Jadwal Bawaan"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_employee__schedule_pattern_id
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_employee_base__schedule_pattern_id
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_employee_public__schedule_pattern_id
+msgid ""
+"Default attendance schedule pattern copied onto a new timesheet when this "
+"employee is set on it and the Schedule Source is Pattern."
+msgstr "Pola jadwal absensi bawaan yang disalin ke lembar waktu baru saat karyawan ini diisikan padanya dan Sumber Jadwal adalah Pola."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_employee__schedule_source
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_employee_base__schedule_source
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_employee_public__schedule_source
+msgid ""
+"Default attendance schedule source copied onto a new timesheet's own "
+"Schedule Source when this employee is set on it. A new employee takes the "
+"default of the company."
+msgstr "Sumber jadwal absensi bawaan yang disalin ke Sumber Jadwal milik lembar waktu baru saat karyawan ini diisikan padanya. Karyawan baru mengambil bawaan dari perusahaan."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_res_company__check_in_reason_id
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_res_config_settings__check_in_reason_id
+msgid ""
+"Default reason applied to the check-in of a system-generated attendance "
+"record created when a sign-out is detected as an anomaly (outside the check "
+"out buffer). Falls back to the module's default check in reason when left "
+"empty."
+msgstr "Alasan bawaan yang diterapkan pada absen masuk dari catatan absensi buatan sistem yang dibuat saat absen keluar terdeteksi sebagai anomali (di luar toleransi absen keluar). Bila dikosongkan, memakai alasan absen masuk bawaan modul."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_res_company__check_out_reason_id
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_res_config_settings__check_out_reason_id
+msgid ""
+"Default reason applied to the check-out of a system-generated attendance "
+"record created when a sign-out is detected as an anomaly (outside the check "
+"out buffer). Falls back to the module's default check out reason when left "
+"empty."
+msgstr "Alasan bawaan yang diterapkan pada absen keluar dari catatan absensi buatan sistem yang dibuat saat absen keluar terdeteksi sebagai anomali (di luar toleransi absen keluar). Bila dikosongkan, memakai alasan absen keluar bawaan modul."
+
+#. module: ssi_timesheet_attendance
+#: model_terms:ir.actions.act_window,help:ssi_timesheet_attendance.resource_calendar_action
+msgid ""
+"Define working hours and time table that could be scheduled to your project "
+"members"
+msgstr "Tentukan jam kerja dan jadwal waktu yang dapat dijadwalkan untuk anggota proyek Anda"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_in_latitude
+msgid ""
+"Device latitude recorded at check-in time. Filled by the attendance mobile "
+"client; 0.0 on records created without a geolocation reading (menu, Sign "
+"In/Sign Out, top bar widget)."
+msgstr "Lintang perangkat yang dicatat saat absen masuk. Diisi oleh klien seluler absensi; 0.0 pada catatan yang dibuat tanpa pembacaan geolokasi (menu, Absen Masuk/Absen Keluar, widget bilah atas)."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_out_latitude
+msgid ""
+"Device latitude recorded at check-out time. Filled by the attendance mobile "
+"client; 0.0 on records created without a geolocation reading (menu, Sign "
+"In/Sign Out, top bar widget)."
+msgstr "Lintang perangkat yang dicatat saat absen keluar. Diisi oleh klien seluler absensi; 0.0 pada catatan yang dibuat tanpa pembacaan geolokasi (menu, Absen Masuk/Absen Keluar, widget bilah atas)."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_in_longitude
+msgid ""
+"Device longitude recorded at check-in time. Filled by the attendance mobile "
+"client; 0.0 on records created without a geolocation reading (menu, Sign "
+"In/Sign Out, top bar widget)."
+msgstr "Bujur perangkat yang dicatat saat absen masuk. Diisi oleh klien seluler absensi; 0.0 pada catatan yang dibuat tanpa pembacaan geolokasi (menu, Absen Masuk/Absen Keluar, widget bilah atas)."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_out_longitude
+msgid ""
+"Device longitude recorded at check-out time. Filled by the attendance mobile"
+" client; 0.0 on records created without a geolocation reading (menu, Sign "
+"In/Sign Out, top bar widget)."
+msgstr "Bujur perangkat yang dicatat saat absen keluar. Diisi oleh klien seluler absensi; 0.0 pada catatan yang dibuat tanpa pembacaan geolokasi (menu, Absen Masuk/Absen Keluar, widget bilah atas)."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_base__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_generate_timesheet__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_daily_summary__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_company__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__early_start_hour
+msgid "Early Start"
+msgstr "Mulai Lebih Awal"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__effect
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__effect
+msgid "Effect"
+msgstr "Efek"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__employee_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__employee_id
+msgid "Employee"
+msgstr "Karyawan"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__hour_to
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__hour_to
+msgid "End of the working slot, as hours of the day (0.0 to 24.0)."
+msgstr "Akhir slot kerja, dalam jam pada hari tersebut (0.0 sampai 24.0)."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__date_ids
+msgid ""
+"Exceptions that override the recurring rules on one calendar date. A "
+"national public holiday still wins over a special date."
+msgstr "Pengecualian yang menimpa aturan berulang pada satu tanggal kalender. Hari libur nasional tetap lebih diutamakan daripada tanggal khusus."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__finish_early_hour
+msgid "Finish Early"
+msgstr "Selesai Lebih Awal"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__finish_late_hour
+msgid "Finish Late"
+msgstr "Selesai Lebih Lambat"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__date_start
+msgid "First day this line applies. Empty means no lower limit."
+msgstr "Hari pertama baris ini berlaku. Kosong berarti tanpa batas bawah."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_location__activity_type_icon
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_reason__activity_type_icon
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome, mis. fa-tasks"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__note
+msgid "Free text that explains the exception."
+msgstr "Teks bebas yang menjelaskan pengecualian."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__frequency_id
+msgid "Frequency"
+msgstr "Frekuensi"
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_attendance_schedule_pattern_line.py:0
+#, python-format
+msgid "Frequency of a pattern line must repeat every 1 interval"
+msgstr "Frekuensi baris pola harus berulang setiap 1 interval"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model,name:ssi_timesheet_attendance.model_hr_generate_timesheet
+msgid "Generate Timesheet"
+msgstr "Buat Lembar Waktu"
+
+#. module: ssi_timesheet_attendance
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_timesheet_attendance_view_form
+msgid "Geolocation"
+msgstr "Geolokasi"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model,name:ssi_timesheet_attendance.model_hr_timesheet_daily_summary
+msgid "HR Timesheet Daily Summary"
+msgstr "Ringkasan Harian Lembar Waktu SDM"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__hour_from
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__hour_from
+msgid "Hour From"
+msgstr "Jam Dari"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__hour_to
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__hour_to
+msgid "Hour To"
+msgstr "Jam Sampai"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_base__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_generate_timesheet__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_daily_summary__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_company__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_location__activity_exception_icon
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_reason__activity_exception_icon
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menunjukkan aktivitas pengecualian."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_location__message_needaction
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_location__message_unread
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_reason__message_needaction
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_reason__message_unread
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_needaction
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_location__message_has_error
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_reason__message_has_error
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan mengalami kesalahan pengiriman."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__message_is_follower
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__message_is_follower
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_base____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_generate_timesheet____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_daily_summary____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_company____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_config_settings____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__write_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__write_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__write_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__write_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__write_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__write_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__write_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__write_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__write_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__write_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__write_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__write_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__date_end
+msgid "Last day this line applies. Empty means no upper limit."
+msgstr "Hari terakhir baris ini berlaku. Kosong berarti tanpa batas atas."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__late_start_hour
+msgid "Late Start"
+msgstr "Mulai Lebih Lambat"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee__latest_attendance_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_base__latest_attendance_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_public__latest_attendance_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet__latest_attendance_id
+msgid "Latest Attedance"
+msgstr "Absensi Terakhir"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__latitude
+msgid "Latitude"
+msgstr "Lintang"
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_attendance_location.py:0
+#, python-format
+msgid ""
+"Latitude and longitude cannot both be 0. Enter the actual coordinate of the "
+"location."
+msgstr "Lintang dan bujur tidak boleh sama-sama 0. Masukkan koordinat sebenarnya dari lokasi tersebut."
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_attendance_location.py:0
+#: code:addons/ssi_timesheet_attendance/models/hr_timesheet_attendance.py:0
+#, python-format
+msgid "Latitude must be between -90 and 90 degrees."
+msgstr "Lintang harus berada di antara -90 dan 90 derajat."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_location__latitude
+msgid ""
+"Latitude of the location's center point, in decimal degrees (-90 to 90). "
+"Stored with 7 decimal digits of precision (~1 cm) so the tolerance radius "
+"stays meaningful."
+msgstr "Lintang titik pusat lokasi, dalam derajat desimal (-90 sampai 90). Disimpan dengan 7 digit desimal presisi (~1 cm) agar radius toleransi tetap bermakna."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__name
+msgid "Location"
+msgstr "Lokasi"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__longitude
+msgid "Longitude"
+msgstr "Bujur"
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_attendance_location.py:0
+#: code:addons/ssi_timesheet_attendance/models/hr_timesheet_attendance.py:0
+#, python-format
+msgid "Longitude must be between -180 and 180 degrees."
+msgstr "Bujur harus berada di antara -180 dan 180 derajat."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_location__longitude
+msgid ""
+"Longitude of the location's center point, in decimal degrees (-180 to 180). "
+"Stored with 7 decimal digits of precision (~1 cm) so the tolerance radius "
+"stays meaningful."
+msgstr "Bujur titik pusat lokasi, dalam derajat desimal (-180 sampai 180). Disimpan dengan 7 digit desimal presisi (~1 cm) agar radius toleransi tetap bermakna."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_location__active
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_reason__active
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__active
+msgid ""
+"Master data status\n"
+"\n"
+"* Inactive data can not be selected when creating new transaction\n"
+"* Transaction with inactive master data can still be viewed\n"
+"* Set master data as inactive if master data no longger needed,\n"
+"but master data already used on transaction"
+msgstr ""
+"Status data master\n"
+"\n"
+"* Data tidak aktif tidak dapat dipilih saat membuat transaksi baru\n"
+"* Transaksi dengan data master tidak aktif masih dapat dilihat\n"
+"* Jadikan data master tidak aktif jika data master tidak lagi diperlukan,\n"
+"tetapi data master sudah dipakai pada transaksi"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_location__code
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_reason__code
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__code
+msgid ""
+"Master data unique identifier.\n"
+"\n"
+"* Fill with '/' if You do not need unique identifier\n"
+"* Click 'Generate Code' button to automatically assign code.\n"
+"  Sequence template mush be set to perform this action\n"
+"  Only master data with '/' code will be assign automatic code"
+msgstr ""
+"Pengenal unik data master.\n"
+"\n"
+"* Isi dengan '/' jika Anda tidak memerlukan pengenal unik\n"
+"* Klik tombol 'Buat Kode' untuk menetapkan kode secara otomatis.\n"
+"  Templat urutan harus diatur untuk melakukan tindakan ini\n"
+"  Hanya data master dengan kode '/' yang akan mendapat kode otomatis"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__message_has_error
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__message_has_error
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__message_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__message_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__activity_summary
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__activity_summary
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__activity_type_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__activity_type_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_timesheet_attendance
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_timesheet_attendance_view_search
+msgid "No Check Out"
+msgstr "Tanpa Absen Keluar"
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_timesheet_attendance.py:0
+#, python-format
+msgid ""
+"No registered location covers the %(side)s coordinate (%(latitude)s, "
+"%(longitude)s)."
+msgstr "Tidak ada lokasi terdaftar yang mencakup koordinat %(side)s (%(latitude)s, %(longitude)s)."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__note
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__note
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__note
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah Kesalahan"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_location__message_needaction_counter
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_reason__message_needaction_counter
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_location__message_has_error_counter
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_reason__message_has_error_counter
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_location__message_unread_counter
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_reason__message_unread_counter
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_attendance_schedule_pattern_date__effect__off
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_attendance_schedule_pattern_line__effect__off
+msgid "Off"
+msgstr "Libur"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_timesheet_attendance__state__open
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_timesheet_attendance_schedule__state__open
+msgid "Open"
+msgstr "Terbuka"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__sequence
+msgid "Order of the line. The first Work line that covers a day wins."
+msgstr "Urutan baris. Baris Kerja pertama yang mencakup suatu hari yang berlaku."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__pattern_id
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_employee__schedule_source__pattern
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_employee_base__schedule_source__pattern
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_employee_public__schedule_source__pattern
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_timesheet__schedule_source__pattern
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__res_company__default_schedule_source__pattern
+msgid "Pattern"
+msgstr "Pola"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__pattern_line_id
+msgid "Pattern Line"
+msgstr "Baris Pola"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__line_ids
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_attendance_schedule_pattern_view_form
+msgid "Pattern Lines"
+msgstr "Baris Pola"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__pattern_line_id
+msgid ""
+"Pattern line that gave this slot. Empty when the slot comes from a special "
+"date of the pattern, or when the line was deleted. Kept only as a trace."
+msgstr "Baris pola yang menghasilkan slot ini. Kosong bila slot berasal dari tanggal khusus pada pola, atau bila baris tersebut telah dihapus. Disimpan hanya sebagai jejak."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_timesheet_attendance__state__present
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_timesheet_attendance_schedule__state__present
+msgid "Present"
+msgstr "Hadir"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__radius
+msgid "Radius (meter)"
+msgstr "Radius (meter)"
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_attendance_location.py:0
+#, python-format
+msgid "Radius must be greater than 0."
+msgstr "Radius harus lebih besar dari 0."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__real_date_end
+msgid "Real Date End"
+msgstr "Tanggal Selesai Aktual"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__real_date_start
+msgid "Real Date Start"
+msgstr "Tanggal Mulai Aktual"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__real_valid_hour
+msgid "Real Valid Hour"
+msgstr "Jam Valid Aktual"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__real_work_hour
+msgid "Real Work Hour"
+msgstr "Jam Kerja Aktual"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__name
+msgid "Reason"
+msgstr "Alasan"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__reason_check_in_id
+msgid "Reason In"
+msgstr "Alasan Masuk"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__reason_check_out_id
+msgid "Reason Out"
+msgstr "Alasan Keluar"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__frequency_id
+msgid ""
+"Recurrence rule that selects the days of this line. It must repeat every 1 "
+"interval; for example every week on Saturday, or every month on the second "
+"Saturday."
+msgstr "Aturan pengulangan yang memilih hari-hari pada baris ini. Harus berulang setiap 1 interval; misalnya setiap minggu pada hari Sabtu, atau setiap bulan pada hari Sabtu kedua."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__line_ids
+msgid ""
+"Recurring rules of the pattern. An Off line wins over a Work line that "
+"covers the same day; among Work lines the first one by sequence wins."
+msgstr "Aturan berulang dari pola. Baris Libur mengalahkan baris Kerja yang mencakup hari yang sama; di antara baris Kerja, yang pertama menurut urutan yang berlaku."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_in_location_id
+msgid ""
+"Registered location whose radius covers the check-in coordinate, chosen by "
+"nearest distance when more than one covers it. Computed once from the check-"
+"in coordinate and left untouched afterwards - editing a registered "
+"location's coordinate or radius later does not retroactively move past "
+"attendance."
+msgstr "Lokasi terdaftar yang radiusnya mencakup koordinat absen masuk, dipilih berdasarkan jarak terdekat bila lebih dari satu yang mencakupnya. Dihitung sekali dari koordinat absen masuk dan tidak diubah sesudahnya - mengubah koordinat atau radius lokasi terdaftar di kemudian hari tidak memindahkan absensi lampau secara surut."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_timesheet_attendance__check_out_location_id
+msgid ""
+"Registered location whose radius covers the check-out coordinate, chosen by "
+"nearest distance when more than one covers it. Computed once from the check-"
+"out coordinate and left untouched afterwards - editing a registered "
+"location's coordinate or radius later does not retroactively move past "
+"attendance."
+msgstr "Lokasi terdaftar yang radiusnya mencakup koordinat absen keluar, dipilih berdasarkan jarak terdekat bila lebih dari satu yang mencakupnya. Dihitung sekali dari koordinat absen keluar dan tidak diubah sesudahnya - mengubah koordinat atau radius lokasi terdaftar di kemudian hari tidak memindahkan absensi lampau secara surut."
+
+#. module: ssi_timesheet_attendance
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.res_config_settings_view_form
+msgid ""
+"Reject an attendance whose check-in or check-out\n"
+"                                coordinate does not fall within any registered\n"
+"                                attendance location's radius."
+msgstr ""
+"Tolak absensi yang koordinat absen masuk atau absen keluarnya\n"
+"                                tidak berada dalam radius lokasi absensi\n"
+"                                yang terdaftar."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_company__attendance_location_required
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_res_config_settings__attendance_location_required
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.res_config_settings_view_form
+msgid "Require Registered Attendance Location"
+msgstr "Wajibkan Lokasi Absensi Terdaftar"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__activity_user_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__activity_user_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna Penanggung Jawab"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet__running_attendance
+msgid "Running Attendance"
+msgstr "Absensi Berjalan"
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_timesheet_attendance_schedule.py:0
+#, python-format
+msgid "Schedule Hours Cannot Greater Than 24 Hours"
+msgstr "Jam Jadwal Tidak Boleh Lebih dari 24 Jam"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee__schedule_pattern_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_base__schedule_pattern_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_public__schedule_pattern_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet__schedule_pattern_id
+msgid "Schedule Pattern"
+msgstr "Pola Jadwal"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee__schedule_source
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_base__schedule_source
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_public__schedule_source
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet__schedule_source
+msgid "Schedule Source"
+msgstr "Sumber Jadwal"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__schedule_work_hour
+msgid "Schedule Work Hour"
+msgstr "Jam Kerja Terjadwal"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_res_company__default_schedule_pattern_id
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_res_config_settings__schedule_pattern_id
+msgid ""
+"Schedule pattern a new employee of this company starts with, used when the "
+"schedule source is Pattern."
+msgstr "Pola jadwal yang digunakan karyawan baru di perusahaan ini pada awalnya, dipakai saat sumber jadwal adalah Pola."
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_timesheet.py:0
+#, python-format
+msgid "Schedule pattern is required when schedule source is pattern"
+msgstr "Pola jadwal wajib diisi bila sumber jadwal adalah pola"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_res_company__default_schedule_source
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_res_config_settings__schedule_source
+msgid ""
+"Schedule source a new employee of this company starts with. The employee "
+"then passes it on to the timesheets of that employee."
+msgstr "Sumber jadwal yang digunakan karyawan baru di perusahaan ini pada awalnya. Karyawan kemudian meneruskannya ke lembar waktu karyawan tersebut."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__sequence
+msgid "Sequence"
+msgstr "Urutan"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__sheet_id
+msgid "Sheet"
+msgstr "Lembar"
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_timesheet_attendance.py:0
+#, python-format
+msgid "Sheet Not FOUND .. Check in "
+msgstr "Lembar Waktu Tidak DITEMUKAN .. Absen masuk "
+
+#. module: ssi_timesheet_attendance
+#. openerp-web
+#: code:addons/ssi_timesheet_attendance/static/src/xml/attendance_systray.xml:0
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_employee__attendance_status__sign_in
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_employee_base__attendance_status__sign_in
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_employee_public__attendance_status__sign_in
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_employee_self_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_timesheet_view_attendance_form
+#, python-format
+msgid "Sign In"
+msgstr "Absen Masuk"
+
+#. module: ssi_timesheet_attendance
+#. openerp-web
+#: code:addons/ssi_timesheet_attendance/static/src/xml/attendance_systray.xml:0
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_employee__attendance_status__sign_out
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_employee_base__attendance_status__sign_out
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_employee_public__attendance_status__sign_out
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_employee_self_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_timesheet_view_attendance_form
+#, python-format
+msgid "Sign Out"
+msgstr "Absen Keluar"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__date_ids
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_attendance_schedule_pattern_view_form
+msgid "Special Dates"
+msgstr "Tanggal Khusus"
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_attendance_schedule_pattern_date.py:0
+#, python-format
+msgid "Special date must be unique within a pattern"
+msgstr "Tanggal khusus harus unik dalam satu pola"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__hour_from
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__hour_from
+msgid "Start of the working slot, as hours of the day (0.0 to 24.0)."
+msgstr "Awal slot kerja, dalam jam pada hari tersebut (0.0 sampai 24.0)."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__state
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance_schedule__state
+msgid "State"
+msgstr "Status"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_location__activity_state
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_reason__activity_state
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tanggal jatuh tempo sudah lewat\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Direncanakan: Aktivitas mendatang."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model,name:ssi_timesheet_attendance.model_hr_timesheet
+msgid "Timesheet"
+msgstr "Lembar Waktu"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model,name:ssi_timesheet_attendance.model_hr_timesheet_attendance
+#: model:res.groups,name:ssi_timesheet_attendance.hr_timesheet_attendance_group
+msgid "Timesheet Attendance"
+msgstr "Absensi Lembar Waktu"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model,name:ssi_timesheet_attendance.model_hr_timesheet_attendance_schedule
+msgid "Timesheet Attendance Schedule"
+msgstr "Jadwal Absensi Lembar Waktu"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee__timesheet_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_base__timesheet_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_employee_public__timesheet_ids
+msgid "Timesheet(s)"
+msgstr "Lembar Waktu"
+
+#. module: ssi_timesheet_attendance
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_timesheet_attendance_view_search
+msgid "Today"
+msgstr "Hari Ini"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_location__radius
+msgid ""
+"Tolerance radius around the center point, in METERS. An attendance reading "
+"within this distance of the center point is considered to be taken at this "
+"location."
+msgstr "Radius toleransi di sekitar titik pusat, dalam METER. Pembacaan absensi dalam jarak ini dari titik pusat dianggap diambil di lokasi ini."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_res_company__checkout_buffer
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_res_config_settings__checkout_buffer
+msgid ""
+"Tolerance, in hours, after the scheduled end of a schedule slot. It is used "
+"twice. First, an attendance is matched to a slot only when its check-in is "
+"no later than this many hours after the slot ends. Second, it is the "
+"tolerance between the scheduled end of the attendance and the actual check-"
+"out time before a check-out recorded on a different date than its attendance"
+" is treated as an anomaly (a new attendance record is created instead of "
+"closing the current one). A value of 0.0 allows no tolerance at all."
+msgstr "Toleransi, dalam jam, setelah akhir terjadwal sebuah slot jadwal. Digunakan dua kali. Pertama, absensi dicocokkan dengan slot hanya bila absen masuknya tidak lebih lambat dari sekian jam setelah slot berakhir. Kedua, ini adalah toleransi antara akhir terjadwal absensi dan waktu absen keluar yang sebenarnya, sebelum absen keluar yang dicatat pada tanggal berbeda dari absensinya dianggap anomali (catatan absensi baru dibuat, bukan menutup catatan saat ini). Nilai 0.0 berarti tidak ada toleransi sama sekali."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_res_company__checkin_buffer
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_res_config_settings__checkin_buffer
+msgid ""
+"Tolerance, in hours, before the scheduled start of a schedule slot. An "
+"attendance is matched to a slot only when its check-in falls inside the "
+"slot's window: from this many hours before the slot starts until the check "
+"out buffer after the slot ends. A check-in outside every slot's window is "
+"left without a schedule."
+msgstr "Toleransi, dalam jam, sebelum awal terjadwal sebuah slot jadwal. Absensi dicocokkan dengan slot hanya bila absen masuknya berada di dalam jendela slot: dari sekian jam sebelum slot dimulai hingga toleransi absen keluar setelah slot berakhir. Absen masuk di luar jendela semua slot dibiarkan tanpa jadwal."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet__total_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_daily_summary__total_attendance
+msgid "Total Attendance"
+msgstr "Total Absensi"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__total_hour
+msgid "Total Hour"
+msgstr "Total Jam"
+
+#. module: ssi_timesheet_attendance
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance.hr_timesheet_attendance_view_search
+msgid "Total Hour > 16h"
+msgstr "Total Jam > 16j"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_daily_summary__total_valid_attendance
+msgid "Total Valid Attendance"
+msgstr "Total Absensi Valid"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__total_valid_hour
+msgid "Total Valid Hour"
+msgstr "Total Jam Valid"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_location__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_reason__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada catatan."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__message_unread
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__message_unread
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_unread
+msgid "Unread Messages"
+msgstr "Pesan yang Belum Dibaca"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan yang Belum Dibaca"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__valid_check_in
+msgid "Valid Check In"
+msgstr "Absen Masuk Valid"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet_attendance__valid_check_out
+msgid "Valid Check Out"
+msgstr "Absen Keluar Valid"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__date_start
+msgid "Valid From"
+msgstr "Berlaku Dari"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__date_end
+msgid "Valid Until"
+msgstr "Berlaku Hingga"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_location__website_message_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_reason__website_message_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_location__website_message_ids
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_reason__website_message_ids
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_res_company__attendance_location_required
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_res_config_settings__attendance_location_required
+msgid ""
+"When enabled, an attendance whose check-in or check-out coordinate does not "
+"fall within any registered attendance location's radius is rejected. Does "
+"not, by itself, make a GPS reading mandatory - an attendance created without"
+" any coordinate at all (Sign In/Sign Out, the top bar widget, or the backend"
+" menu) is unaffected either way."
+msgstr "Bila diaktifkan, absensi yang koordinat absen masuk atau absen keluarnya tidak berada dalam radius lokasi absensi terdaftar mana pun akan ditolak. Ini tidak dengan sendirinya mewajibkan pembacaan GPS - absensi yang dibuat tanpa koordinat sama sekali (Absen Masuk/Absen Keluar, widget bilah atas, atau menu backend) tidak terpengaruh."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_timesheet__schedule_source
+msgid ""
+"Where this timesheet's attendance schedule (``schedule_ids``) is generated "
+"from. Working Schedule reads the attendance intervals of the resource "
+"calendar. Pattern resolves the recurring rules and special dates of an "
+"attendance schedule pattern. Other modules can add more sources."
+msgstr "Sumber pembuatan jadwal absensi lembar waktu ini (``schedule_ids``). Jadwal Kerja membaca interval absensi dari kalender sumber daya. Pola menyelesaikan aturan berulang dan tanggal khusus dari sebuah pola jadwal absensi. Modul lain dapat menambah sumber."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_attendance_schedule_pattern_date__effect__work
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_attendance_schedule_pattern_line__effect__work
+msgid "Work"
+msgstr "Kerja"
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_line__effect
+msgid ""
+"Work gives a schedule slot on the days the frequency covers. Off removes the"
+" day, even when a Work line covers it too."
+msgstr "Kerja memberi slot jadwal pada hari-hari yang dicakup frekuensi. Libur menghapus hari tersebut, meskipun baris Kerja juga mencakupnya."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.model.fields,help:ssi_timesheet_attendance.field_hr_attendance_schedule_pattern_date__effect
+msgid ""
+"Work gives a schedule slot on this date, even when the recurring rules say "
+"otherwise. Off removes the date."
+msgstr "Kerja memberi slot jadwal pada tanggal ini, meskipun aturan berulang menyatakan sebaliknya. Libur menghapus tanggal tersebut."
+
+#. module: ssi_timesheet_attendance
+#: model:ir.actions.act_window,name:ssi_timesheet_attendance.resource_calendar_action
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance.field_hr_timesheet__working_schedule_id
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_employee__schedule_source__working_schedule
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_employee_base__schedule_source__working_schedule
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_employee_public__schedule_source__working_schedule
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__hr_timesheet__schedule_source__working_schedule
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance.selection__res_company__default_schedule_source__working_schedule
+#: model:ir.ui.menu,name:ssi_timesheet_attendance.resource_calendar_menu
+#: model:res.groups,name:ssi_timesheet_attendance.working_schedule_group
+msgid "Working Schedule"
+msgstr "Jadwal Kerja"
+
+#. module: ssi_timesheet_attendance
+#: code:addons/ssi_timesheet_attendance/models/hr_attendance_schedule_pattern_date.py:0
+#: code:addons/ssi_timesheet_attendance/models/hr_attendance_schedule_pattern_line.py:0
+#, python-format
+msgid "Working hours must satisfy 0 <= Hour From < Hour To <= 24"
+msgstr "Jam kerja harus memenuhi 0 <= Jam Dari < Jam Sampai <= 24"
+
+#. module: ssi_timesheet_attendance
+#: model:hr.attendance_reason,name:ssi_timesheet_attendance.hr_attendance_reason_system_check_in
+msgid "[SYSTEM] Automatic check in due to inactivity"
+msgstr "[SISTEM] Absen masuk otomatis karena tidak aktif"
+
+#. module: ssi_timesheet_attendance
+#: model:hr.attendance_reason,name:ssi_timesheet_attendance.hr_attendance_reason_system_check_out
+msgid "[SYSTEM] Automatic check out due to inactivity"
+msgstr "[SISTEM] Absen keluar otomatis karena tidak aktif"
