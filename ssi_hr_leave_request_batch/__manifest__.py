@@ -3,7 +3,7 @@
 # License LGPL-3.0 or later (http://www.gnu.org/licenses/lgpl).
 {
     "name": "Leave Request Batch",
-    "version": "14.0.2.1.2",
+    "version": "14.0.2.1.3",
     "category": "Human Resource",
     "website": "https://simetri-sinergi.id",
     "author": "PT. Simetri Sinergi Indonesia, OpenSynergy Indonesia",
