@@ -50,7 +50,7 @@ addon | version | maintainers | summary
 [ssi_timesheet_attendance](ssi_timesheet_attendance/) | 14.0.1.22.5 |  | Timesheet Attendance
 [ssi_timesheet_attendance_operating_unit](ssi_timesheet_attendance_operating_unit/) | 14.0.1.1.2 |  | Timesheet + Attendance + Operating Unit
 [ssi_timesheet_attendance_shift](ssi_timesheet_attendance_shift/) | 14.0.1.4.4 |  | Timesheet Attendance Shift
-[ssi_timesheet_attendance_work_log](ssi_timesheet_attendance_work_log/) | 14.0.1.4.1 |  | Timesheet + Attendance + Work Log
+[ssi_timesheet_attendance_work_log](ssi_timesheet_attendance_work_log/) | 14.0.1.4.2 |  | Timesheet + Attendance + Work Log
 [ssi_timesheet_documenso_signing](ssi_timesheet_documenso_signing/) | 14.0.1.1.0 |  | Timesheet - Documenso Signing Integration
 [ssi_timesheet_operating_unit](ssi_timesheet_operating_unit/) | 14.0.1.2.1 |  | Timesheet + Operating Unit
 [ssi_timesheet_state_change_constrain](ssi_timesheet_state_change_constrain/) | 14.0.1.1.0 |  | Timesheet State Change Constrain
