@@ -1,0 +1,681 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_hr_leave_allocation_request_batch
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation__batch_id
+msgid "# Batch"
+msgstr "# Batch"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__name
+msgid "# Document"
+msgstr "No. Dokumen"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_needaction
+msgid "Action Needed"
+msgstr "Perlu Tindakan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__active_approval_ids
+msgid "Active Approvals"
+msgstr "Persetujuan Aktif"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__active_approver_partner_ids
+msgid "Active Partners"
+msgstr "Mitra Aktif"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__active_approver_user_ids
+msgid "Active Users"
+msgstr "Pengguna Aktif"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:res.groups,name:ssi_hr_leave_allocation_request_batch.hr_leave_allocation_request_batch_all_group
+msgid "All"
+msgstr "Semua"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__allowed_policy_template_ids
+msgid "Allowed Policy Templates"
+msgstr "Templat Kebijakan yang Diizinkan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__approval_template_id
+msgid "Approval Configuration"
+msgstr "Konfigurasi Persetujuan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__approval_template_id
+msgid "Approval Template"
+msgstr "Templat Persetujuan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__approval_ids
+msgid "Approvals"
+msgstr "Persetujuan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__approve_ok
+msgid ""
+"Approve policy\n"
+"\n"
+"* If active user can see and execute 'Approve' button"
+msgstr ""
+"Kebijakan Setujui\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Setujui'"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__approved
+msgid "Approved"
+msgstr "Disetujui"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__approve_ok
+msgid "Can Approve"
+msgstr "Dapat Menyetujui"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__cancel_ok
+msgid "Can Cancel"
+msgstr "Dapat Membatalkan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__confirm_ok
+msgid "Can Confirm"
+msgstr "Dapat Mengonfirmasi"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__done_ok
+msgid "Can Finished"
+msgstr "Dapat Diselesaikan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__manual_number_ok
+msgid "Can Input Manual Document Number"
+msgstr "Dapat Memasukkan Nomor Dokumen Manual"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__reject_ok
+msgid "Can Reject"
+msgstr "Dapat Menolak"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__restart_ok
+msgid "Can Restart"
+msgstr "Dapat Memulai Ulang"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__restart_approval_ok
+msgid "Can Restart Approval"
+msgstr "Dapat Memulai Ulang Persetujuan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__can_be_extended
+msgid "Can be Extended"
+msgstr "Dapat Diperpanjang"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__cancel_reason_id
+msgid "Cancel Reason"
+msgstr "Alasan Pembatalan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__cancel_ok
+msgid ""
+"Cancel policy\n"
+"\n"
+"* If active user can see and execute 'Cancel' button"
+msgstr ""
+"Kebijakan Batal\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Batal'"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields.selection,name:ssi_hr_leave_allocation_request_batch.selection__hr_leave_allocation_request_batch__state__cancel
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__company_id
+#: model:res.groups,name:ssi_hr_leave_allocation_request_batch.hr_leave_allocation_request_batch_company_group
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__company_partner_id
+msgid "Company Partner"
+msgstr "Mitra Perusahaan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:res.groups,name:ssi_hr_leave_allocation_request_batch.hr_leave_allocation_request_batch_company_child_group
+msgid "Company and All Child Companies"
+msgstr "Perusahaan dan Semua Perusahaan Turunan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__company_id
+msgid ""
+"Company that own the document\n"
+"\n"
+"* Automatically filled with user's company.\n"
+"  Default company can be changed"
+msgstr ""
+"Perusahaan pemilik dokumen\n"
+"\n"
+"* Terisi otomatis dengan perusahaan pengguna.\n"
+"  Perusahaan bawaan dapat diubah"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__confirm_ok
+msgid ""
+"Confirm policy\n"
+"\n"
+"* If active user can see and execute 'Confirm' button"
+msgstr ""
+"Kebijakan Konfirmasi\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Konfirmasi'"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__date_end
+#: model_terms:ir.ui.view,arch_db:ssi_hr_leave_allocation_request_batch.hr_leave_allocation_request_batch_view_search
+msgid "Date End"
+msgstr "Tanggal Selesai"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__date_extended
+#: model_terms:ir.ui.view,arch_db:ssi_hr_leave_allocation_request_batch.hr_leave_allocation_request_batch_view_search
+msgid "Date Extended"
+msgstr "Tanggal Perpanjangan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__date_start
+#: model_terms:ir.ui.view,arch_db:ssi_hr_leave_allocation_request_batch.hr_leave_allocation_request_batch_view_search
+msgid "Date Start"
+msgstr "Tanggal Mulai"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation__display_name
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields.selection,name:ssi_hr_leave_allocation_request_batch.selection__hr_leave_allocation_request_batch__state__done
+msgid "Done"
+msgstr "Selesai"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__done_ok
+msgid ""
+"Done policy\n"
+"\n"
+"* If active user can see and execute 'Done' button"
+msgstr ""
+"Kebijakan Selesai\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Selesai'"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields.selection,name:ssi_hr_leave_allocation_request_batch.selection__hr_leave_allocation_request_batch__state__draft
+msgid "Draft"
+msgstr "Draf"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__employee_ids
+#: model_terms:ir.ui.view,arch_db:ssi_hr_leave_allocation_request_batch.hr_leave_allocation_request_batch_view_form
+msgid "Employee"
+msgstr "Karyawan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome, mis. fa-tasks"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__note
+msgid "Free-form note attached to the document, used for any additional remarks or information related to the transaction."
+msgstr "Catatan bebas yang dilampirkan pada dokumen, digunakan untuk keterangan atau informasi tambahan terkait transaksi."
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation__id
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menandai aktivitas pengecualian."
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_needaction
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan mengalami kesalahan pengiriman."
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation____last_update
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model,name:ssi_hr_leave_allocation_request_batch.model_hr_leave_allocation
+msgid "Leave Allocation"
+msgstr "Alokasi Cuti"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__leave_allocation_request_ids
+#: model_terms:ir.ui.view,arch_db:ssi_hr_leave_allocation_request_batch.hr_leave_allocation_request_batch_view_form
+msgid "Leave Allocation Request"
+msgstr "Permohonan Alokasi Cuti"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.actions.act_window,name:ssi_hr_leave_allocation_request_batch.hr_leave_allocation_request_batch_action
+#: model:ir.model,name:ssi_hr_leave_allocation_request_batch.model_hr_leave_allocation_request_batch
+#: model:ir.ui.menu,name:ssi_hr_leave_allocation_request_batch.menu_hr_leave_allocation_request_batch
+msgid "Leave Allocation Request Batch"
+msgstr "Batch Permohonan Alokasi Cuti"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.module.category,name:ssi_hr_leave_allocation_request_batch.hr_leave_allocation_request_batch_data_ownership_module_category
+#: model:ir.module.category,name:ssi_hr_leave_allocation_request_batch.hr_leave_allocation_request_batch_module_category
+msgid "Leave Allocation Request Batch   "
+msgstr "Batch Permohonan Alokasi Cuti   "
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model_terms:ir.ui.view,arch_db:ssi_hr_leave_allocation_request_batch.hr_leave_allocation_view_search
+msgid "Leave Request Batch"
+msgstr "Batch Permohonan Cuti"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__manual_number_ok
+msgid ""
+"Manual number assignment policy\n"
+"\n"
+"* If active user can edit document number"
+msgstr ""
+"Kebijakan penetapan nomor manual\n"
+"\n"
+"* Jika pengguna aktif dapat mengubah nomor dokumen"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__need_validation
+msgid "Need Validation"
+msgstr "Perlu Validasi"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__next_approval_ids
+msgid "Next Approvals"
+msgstr "Persetujuan Berikutnya"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__number_of_days
+msgid "Number Of Days"
+msgstr "Jumlah Hari"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah kesalahan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+"Mitra (res.partner) yang terhubung dengan perusahaan dokumen\n"
+"\n"
+"* Otomatis mengikuti 'company_id.partner_id'.\n"
+"* Digunakan untuk pelaporan/pencetakan dokumen yang memerlukan mitra\n"
+"  tingkat perusahaan, bukan mitra pengguna penanggung jawab."
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__policy_template_id
+msgid "Policy Template"
+msgstr "Templat Kebijakan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__reject_ok
+msgid ""
+"Reject policy\n"
+"\n"
+"* If active user can see and execute 'Reject' button"
+msgstr ""
+"Kebijakan Tolak\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Tolak'"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__rejected
+#: model:ir.model.fields.selection,name:ssi_hr_leave_allocation_request_batch.selection__hr_leave_allocation_request_batch__state__reject
+msgid "Rejected"
+msgstr "Ditolak"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__user_id
+msgid "Responsible"
+msgstr "Penanggung Jawab"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna Penanggung Jawab"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__restart_approval_ok
+msgid ""
+"Restart approval policy\n"
+"\n"
+"* If active user can see and execute 'Restart Approval' button"
+msgstr ""
+"Kebijakan Mulai Ulang Persetujuan\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Mulai Ulang Persetujuan'"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__restart_ok
+msgid ""
+"Restart policy\n"
+"\n"
+"* If active user can see and execute 'Restart' button"
+msgstr ""
+"Kebijakan Mulai Ulang\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Mulai Ulang'"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__reviewer_id
+msgid "Reviewer"
+msgstr "Pemeriksa"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__state
+msgid "State"
+msgstr "Status"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tenggat sudah lewat\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Direncanakan: Aktivitas mendatang."
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__name
+msgid ""
+"Transaction/document number\n"
+"\n"
+"* Unique indentifer of transaction\n"
+"* Leave '/' to automatically generate number\n"
+"* Change '/' into any number/identifier to manually assign number.\n"
+"  Manual number assignment can be done in 'Draft' state\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign number.\n"
+"* Transaction with number other than '/' can not be deleted."
+msgstr ""
+"Nomor transaksi/dokumen\n"
+"\n"
+"* Pengenal unik transaksi\n"
+"* Biarkan '/' agar nomor dibuat otomatis\n"
+"* Ubah '/' menjadi nomor/pengenal apa pun untuk menetapkan nomor secara manual.\n"
+"  Penetapan nomor manual dapat dilakukan pada status 'Draf'\n"
+"  Hanya pengguna dengan kebijakan 'Dapat Memasukkan Nomor Dokumen Manual' yang dapat menetapkan nomor secara manual.\n"
+"* Transaksi dengan nomor selain '/' tidak dapat dihapus."
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__type_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_leave_allocation_request_batch.hr_leave_allocation_request_batch_view_search
+msgid "Type"
+msgstr "Jenis"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada rekaman."
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_unread
+msgid "Unread Messages"
+msgstr "Pesan yang Belum Dibaca"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan yang Belum Dibaca"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:res.groups,name:ssi_hr_leave_allocation_request_batch.hr_leave_allocation_request_batch_user_group
+msgid "User"
+msgstr "Pengguna"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__user_id
+msgid ""
+"User that responsible for document\n"
+"\n"
+"* Create user can be different with responsible user\n"
+"* Automatically filled with user that initiate document creation.\n"
+"  Default responsible can be changed."
+msgstr ""
+"Pengguna yang bertanggung jawab atas dokumen\n"
+"\n"
+"* Pengguna pembuat dapat berbeda dengan pengguna penanggung jawab\n"
+"* Terisi otomatis dengan pengguna yang memulai pembuatan dokumen.\n"
+"  Penanggung jawab bawaan dapat diubah."
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__reviewer_id
+msgid ""
+"User that responsible to review document\n"
+"\n"
+"* Unless it configured to approve reviewer does not equal to approver"
+msgstr ""
+"Pengguna yang bertanggung jawab memeriksa dokumen\n"
+"\n"
+"* Kecuali dikonfigurasi untuk menyetujui, pemeriksa tidak sama dengan penyetuju"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__active_approver_user_ids
+msgid "Users that can approve/reject document"
+msgstr "Pengguna yang dapat menyetujui/menolak dokumen"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:res.groups,name:ssi_hr_leave_allocation_request_batch.hr_leave_allocation_request_batch_validator_group
+msgid "Validator"
+msgstr "Validator"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:res.groups,name:ssi_hr_leave_allocation_request_batch.hr_leave_allocation_request_batch_viewer_group
+msgid "Viewer"
+msgstr "Penampil"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields.selection,name:ssi_hr_leave_allocation_request_batch.selection__hr_leave_allocation_request_batch__state__confirm
+msgid "Waiting for Approval"
+msgstr "Menunggu Persetujuan"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,field_description:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_hr_leave_allocation_request_batch
+#: model:ir.model.fields,help:ssi_hr_leave_allocation_request_batch.field_hr_leave_allocation_request_batch__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
+msgstr ""
+"Status alur kerja dokumen\n"
+"\n"
+"* 'draft' adalah satu-satunya status dasar yang disediakan mixin ini.\n"
+"* Status lain (mis. confirmed, done, cancel) ditambahkan oleh modul mixin\n"
+"  turunan (seperti mixin confirm/done/cancel) melalui 'selection_add'."
