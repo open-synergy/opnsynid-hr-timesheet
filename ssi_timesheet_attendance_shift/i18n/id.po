@@ -1,0 +1,707 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_timesheet_attendance_shift
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern_detail__pattern_id
+msgid "# Pattern"
+msgstr "# Pola"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_needaction
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_needaction
+msgid "Action Needed"
+msgstr "Perlu Tindakan"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__active
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__activity_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__activity_state
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model,name:ssi_timesheet_attendance_shift.model_hr_attendance_shift
+#: model:res.groups,name:ssi_timesheet_attendance_shift.attendance_shift_group
+msgid "Attendance Shift"
+msgstr "Shift Absensi"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model,name:ssi_timesheet_attendance_shift.model_hr_attendance_shift_assignment
+msgid "Attendance Shift Assignment"
+msgstr "Penugasan Shift Absensi"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.actions.act_window,name:ssi_timesheet_attendance_shift.hr_attendance_shift_assignment_action
+#: model:ir.ui.menu,name:ssi_timesheet_attendance_shift.hr_attendance_shift_assignment_menu
+msgid "Attendance Shift Assignments"
+msgstr "Penugasan Shift Absensi"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model,name:ssi_timesheet_attendance_shift.model_hr_attendance_shift_pattern
+msgid "Attendance Shift Pattern"
+msgstr "Pola Shift Absensi"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model,name:ssi_timesheet_attendance_shift.model_hr_attendance_shift_pattern_detail
+msgid "Attendance Shift Pattern - Detail"
+msgstr "Pola Shift Absensi - Detail"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.actions.act_window,name:ssi_timesheet_attendance_shift.hr_attendance_shift_pattern_action
+#: model:ir.ui.menu,name:ssi_timesheet_attendance_shift.hr_attendance_shift_pattern_menu
+msgid "Attendance Shift Patterns"
+msgstr "Pola Shift Absensi"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.actions.act_window,name:ssi_timesheet_attendance_shift.hr_attendance_shift_action
+#: model:ir.ui.menu,name:ssi_timesheet_attendance_shift.hr_attendance_shift_menu
+msgid "Attendance Shifts"
+msgstr "Shift Absensi"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model,name:ssi_timesheet_attendance_shift.model_hr_employee_base
+msgid "Basic Employee"
+msgstr "Karyawan Dasar"
+
+#. module: ssi_timesheet_attendance_shift
+#: code:addons/ssi_timesheet_attendance_shift/models/hr_timesheet.py:0
+#, python-format
+msgid "Cannot confirm timesheet while an attendance is still open"
+msgstr "Lembar waktu tidak dapat dikonfirmasi selama masih ada absensi yang terbuka"
+
+#. module: ssi_timesheet_attendance_shift
+#: code:addons/ssi_timesheet_attendance_shift/models/hr_timesheet.py:0
+#, python-format
+msgid "Cannot confirm timesheet while an attendance schedule is still open"
+msgstr "Lembar waktu tidak dapat dikonfirmasi selama masih ada jadwal absensi yang terbuka"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__code
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__code
+msgid "Code"
+msgstr "Kode"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model,name:ssi_timesheet_attendance_shift.model_res_company
+msgid "Companies"
+msgstr "Perusahaan"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__create_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_assignment__create_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__create_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern_detail__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__create_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_assignment__create_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__create_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern_detail__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__cross_day
+msgid "Cross Day"
+msgstr "Lintas Hari"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__date_anchor
+msgid "Cycle Anchor Date"
+msgstr "Tanggal Acuan Siklus"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__detail_ids
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance_shift.hr_attendance_shift_pattern_view_form
+msgid "Cycle Days"
+msgstr "Hari Siklus"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__cycle_length
+msgid "Cycle Length (Days)"
+msgstr "Panjang Siklus (Hari)"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_assignment__cycle_offset
+msgid "Cycle Offset (Days)"
+msgstr "Selisih Siklus (Hari)"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_assignment__date_end
+msgid "Date End"
+msgstr "Tanggal Selesai"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_assignment__date_start
+msgid "Date Start"
+msgstr "Tanggal Mulai"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern_detail__day_index
+msgid "Day Index"
+msgstr "Indeks Hari"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_res_company__default_schedule_source
+msgid "Default Schedule Source"
+msgstr "Sumber Jadwal Bawaan"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_employee__schedule_source
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_employee_base__schedule_source
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_employee_public__schedule_source
+msgid ""
+"Default attendance schedule source copied onto a new timesheet's own "
+"Schedule Source when this employee is set on it. A new employee takes the "
+"default of the company."
+msgstr "Sumber jadwal absensi bawaan yang disalin ke Sumber Jadwal lembar waktu baru saat karyawan ini diisikan padanya. Karyawan baru memakai bawaan perusahaan."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_assignment__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern_detail__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_employee_base__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_generate_timesheet__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_timesheet__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_timesheet_attendance__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_timesheet_attendance_schedule__display_name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_res_company__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__cross_day
+msgid ""
+"Display-only flag, True when Work From plus Duration goes past midnight into"
+" the next day."
+msgstr "Penanda hanya untuk tampilan, bernilai True bila Kerja Dari ditambah Durasi melewati tengah malam hingga hari berikutnya."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__hour_end
+msgid ""
+"Display-only hour at which the shift ends, computed as (Work From + "
+"Duration) modulo 24. Never used to compute schedules — that is always based "
+"on Duration."
+msgstr "Jam berakhirnya shift, hanya untuk tampilan, dihitung sebagai (Kerja Dari + Durasi) modulo 24. Tidak pernah dipakai untuk menghitung jadwal, yang selalu berdasarkan Durasi."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__duration
+msgid "Duration (Hours)"
+msgstr "Durasi (Jam)"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__early_check_in_tolerance
+msgid "Early Check In Tolerance"
+msgstr "Toleransi Absen Masuk Lebih Awal"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_assignment__employee_id
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance_shift.hr_attendance_shift_assignment_view_search
+msgid "Employee"
+msgstr "Karyawan"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_assignment__date_start
+msgid "First calendar date this assignment applies from."
+msgstr "Tanggal kalender pertama penugasan ini berlaku."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__activity_type_icon
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome, mis. fa-tasks"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model,name:ssi_timesheet_attendance_shift.model_hr_generate_timesheet
+msgid "Generate Timesheet"
+msgstr "Buat Lembar Waktu"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__date_anchor
+msgid ""
+"Global reference date day-in-cycle 1 is resolved from. Shared by every crew "
+"assigned to this pattern — a crew's own Cycle Offset (on its assignment) is "
+"what makes its rotation start on a different day, not a different anchor."
+msgstr "Tanggal acuan global tempat hari ke-1 dalam siklus ditentukan. Dipakai bersama oleh setiap regu yang ditugaskan pada pola ini. Selisih Siklus milik regu (pada penugasannya) yang membuat rotasinya dimulai pada hari berbeda, bukan acuan yang berbeda."
+
+#. module: ssi_timesheet_attendance_shift
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance_shift.hr_attendance_shift_assignment_view_search
+msgid "Group By"
+msgstr "Kelompokkan Menurut"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__hour_start
+msgid "Hour of day, in the 0-23.99 range, at which the shift starts."
+msgstr "Jam dalam sehari, dalam rentang 0-23,99, saat shift dimulai."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_assignment__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern_detail__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_employee_base__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_generate_timesheet__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_timesheet__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_timesheet_attendance__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_timesheet_attendance_schedule__id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_res_company__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__activity_exception_icon
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menandai aktivitas pengecualian."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_needaction
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_unread
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_needaction
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_has_error
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan mengalami kesalahan pengiriman."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_is_follower
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_assignment____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern_detail____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_employee_base____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_generate_timesheet____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_timesheet____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_timesheet_attendance____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_timesheet_attendance_schedule____last_update
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_res_company____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__write_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_assignment__write_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__write_uid
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern_detail__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__write_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_assignment__write_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__write_date
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern_detail__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_assignment__date_end
+msgid ""
+"Last calendar date this assignment applies to. Left empty, the assignment "
+"has no end date."
+msgstr "Tanggal kalender terakhir penugasan ini berlaku. Bila dikosongkan, penugasan tidak memiliki tanggal berakhir."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__late_check_out_tolerance
+msgid "Late Check Out Tolerance"
+msgstr "Toleransi Absen Keluar Terlambat"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__duration
+msgid ""
+"Length of the shift in hours, counted from Work From. Schedule matching "
+"always uses this value — Work To is a display-only value derived from it, "
+"never the other way around."
+msgstr "Lama shift dalam jam, dihitung dari Kerja Dari. Pencocokan jadwal selalu memakai nilai ini. Kerja Sampai hanyalah nilai tampilan yang diturunkan darinya, bukan sebaliknya."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__active
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__active
+msgid ""
+"Master data status\n"
+"\n"
+"* Inactive data can not be selected when creating new transaction\n"
+"* Transaction with inactive master data can still be viewed\n"
+"* Set master data as inactive if master data no longger needed,\n"
+"but master data already used on transaction"
+msgstr ""
+"Status data master\n"
+"\n"
+"* Data tidak aktif tidak dapat dipilih saat membuat transaksi baru\n"
+"* Transaksi dengan data master tidak aktif masih dapat dilihat\n"
+"* Setel data master menjadi tidak aktif jika data master tidak lagi diperlukan,\n"
+"tetapi data master sudah digunakan pada transaksi"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__code
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__code
+msgid ""
+"Master data unique identifier.\n"
+"\n"
+"* Fill with '/' if You do not need unique identifier\n"
+"* Click 'Generate Code' button to automatically assign code.\n"
+"  Sequence template mush be set to perform this action\n"
+"  Only master data with '/' code will be assign automatic code"
+msgstr ""
+"Pengidentifikasi unik data master.\n"
+"\n"
+"* Isi dengan '/' jika Anda tidak memerlukan pengidentifikasi unik\n"
+"* Klik tombol 'Buat Kode' untuk menetapkan kode secara otomatis.\n"
+"  Template penomoran harus disetel untuk melakukan tindakan ini\n"
+"  Hanya data master dengan kode '/' yang akan diberi kode otomatis"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__late_check_out_tolerance
+msgid ""
+"Matching window, in hours, after the shift end within which an attendance "
+"check-out is still considered part of this shift. This is not a lateness "
+"policy — see Early Check In Tolerance."
+msgstr "Jendela pencocokan, dalam jam, setelah shift berakhir yang masih menganggap absen keluar sebagai bagian dari shift ini. Ini bukan kebijakan keterlambatan, lihat Toleransi Absen Masuk Lebih Awal."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__early_check_in_tolerance
+msgid ""
+"Matching window, in hours, before Work From within which an attendance "
+"check-in is still considered part of this shift. This is not a lateness "
+"policy: lateness itself is still computed from the raw time difference by "
+"hr.timesheet_attendance_schedule."
+msgstr "Jendela pencocokan, dalam jam, sebelum Kerja Dari yang masih menganggap absen masuk sebagai bagian dari shift ini. Ini bukan kebijakan keterlambatan: keterlambatan tetap dihitung dari selisih waktu mentah oleh hr.timesheet_attendance_schedule."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_has_error
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__name
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__activity_summary
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__activity_type_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__note
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__cycle_length
+msgid ""
+"Number of days in one full rotation of this pattern. Every detail line's Day"
+" Index must fall within 1 and this value."
+msgstr "Jumlah hari dalam satu rotasi penuh pola ini. Indeks Hari setiap baris detail harus berada di antara 1 dan nilai ini."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_assignment__cycle_offset
+msgid ""
+"Number of days subtracted from the day-in-cycle formula before taking the "
+"modulo. This is the crew distinguisher: several employees can share the same"
+" Pattern with different offsets so each starts the rotation on a different "
+"day."
+msgstr "Jumlah hari yang dikurangkan dari rumus hari dalam siklus sebelum diambil modulonya. Ini adalah pembeda regu: beberapa karyawan dapat memakai Pola yang sama dengan selisih berbeda sehingga masing-masing memulai rotasi pada hari yang berbeda."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah kesalahan"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_needaction_counter
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_has_error_counter
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_unread_counter
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__detail_ids
+msgid ""
+"One line per day-in-cycle, from 1 to Cycle Length (Days). A line whose Shift"
+" is left empty means that day-in-cycle is a day off."
+msgstr "Satu baris per hari dalam siklus, dari 1 sampai Panjang Siklus (Hari). Baris dengan Shift kosong berarti hari dalam siklus tersebut adalah hari libur."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_assignment__pattern_id
+#: model_terms:ir.ui.view,arch_db:ssi_timesheet_attendance_shift.hr_attendance_shift_assignment_view_search
+msgid "Pattern"
+msgstr "Pola"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern_detail__day_index
+msgid ""
+"Position of this line within the parent pattern's cycle, counted from 1 to "
+"the pattern's Cycle Length (Days)."
+msgstr "Posisi baris ini dalam siklus pola induknya, dihitung dari 1 sampai Panjang Siklus (Hari) pola tersebut."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__activity_user_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna Penanggung Jawab"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_assignment__pattern_id
+msgid "Rotation pattern this employee is assigned to."
+msgstr "Pola rotasi yang ditugaskan kepada karyawan ini."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_employee__schedule_source
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_employee_base__schedule_source
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_employee_public__schedule_source
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_timesheet__schedule_source
+msgid "Schedule Source"
+msgstr "Sumber Jadwal"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_res_company__default_schedule_source
+msgid ""
+"Schedule source a new employee of this company starts with. The employee "
+"then passes it on to the timesheets of that employee."
+msgstr "Sumber jadwal awal untuk karyawan baru perusahaan ini. Karyawan kemudian meneruskannya ke lembar waktu karyawan tersebut."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern_detail__shift_id
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_timesheet_attendance_schedule__shift_id
+msgid "Shift"
+msgstr "Shift"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance_shift.selection__hr_employee__schedule_source__shift
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance_shift.selection__hr_employee_base__schedule_source__shift
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance_shift.selection__hr_employee_public__schedule_source__shift
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance_shift.selection__hr_timesheet__schedule_source__shift
+#: model:ir.model.fields.selection,name:ssi_timesheet_attendance_shift.selection__res_company__default_schedule_source__shift
+msgid "Shift Roster"
+msgstr "Roster Shift"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern_detail__shift_id
+msgid ""
+"Shift that applies on this day-in-cycle. Left empty, this day-in-cycle is a "
+"day off — not incomplete data."
+msgstr "Shift yang berlaku pada hari dalam siklus ini. Bila dikosongkan, hari dalam siklus ini adalah hari libur, bukan data yang belum lengkap."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_timesheet_attendance_schedule__shift_id
+msgid ""
+"Shift this schedule line was generated from, when the owning timesheet's "
+"Schedule Source is Shift Roster. Left empty for schedule lines generated "
+"from a Working Schedule."
+msgstr "Shift asal baris jadwal ini dibuat, bila Sumber Jadwal pada lembar waktu pemiliknya adalah Roster Shift. Dikosongkan untuk baris jadwal yang dibuat dari Jadwal Kerja."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__activity_state
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tanggal jatuh tempo sudah lewat\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Direncanakan: Aktivitas mendatang."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model,name:ssi_timesheet_attendance_shift.model_hr_timesheet
+msgid "Timesheet"
+msgstr "Lembar Waktu"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model,name:ssi_timesheet_attendance_shift.model_hr_timesheet_attendance
+msgid "Timesheet Attendance"
+msgstr "Absensi Lembar Waktu"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model,name:ssi_timesheet_attendance_shift.model_hr_timesheet_attendance_schedule
+msgid "Timesheet Attendance Schedule"
+msgstr "Jadwal Absensi Lembar Waktu"
+
+#. module: ssi_timesheet_attendance_shift
+#: code:addons/ssi_timesheet_attendance_shift/wizards/generate_timesheet.py:0
+#, python-format
+msgid "Timesheet period must start one day after the previous period ends"
+msgstr "Periode lembar waktu harus dimulai satu hari setelah periode sebelumnya berakhir"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada data."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_unread
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_unread
+msgid "Unread Messages"
+msgstr "Pesan yang Belum Dibaca"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan yang Belum Dibaca"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__website_message_ids
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift__website_message_ids
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_attendance_shift_pattern__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,help:ssi_timesheet_attendance_shift.field_hr_timesheet__schedule_source
+msgid ""
+"Where this timesheet's attendance schedule (``schedule_ids``) is generated "
+"from. Working Schedule reads the attendance intervals of the resource "
+"calendar. Pattern resolves the recurring rules and special dates of an "
+"attendance schedule pattern. Other modules can add more sources."
+msgstr "Asal jadwal absensi lembar waktu ini (``schedule_ids``) dibuat. Jadwal Kerja membaca interval absensi dari kalender sumber daya. Pola menentukan aturan berulang dan tanggal khusus dari pola jadwal absensi. Modul lain dapat menambah sumber."
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__hour_start
+msgid "Work From"
+msgstr "Kerja Dari"
+
+#. module: ssi_timesheet_attendance_shift
+#: model:ir.model.fields,field_description:ssi_timesheet_attendance_shift.field_hr_attendance_shift__hour_end
+msgid "Work To"
+msgstr "Kerja Sampai"
