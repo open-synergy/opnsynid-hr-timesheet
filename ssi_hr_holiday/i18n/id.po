@@ -1,0 +1,1205 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_hr_holiday
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_hr_holiday
+#: code:addons/ssi_hr_holiday/models/hr_leave_allocation.py:0
+#, python-format
+msgid ""
+"\n"
+"                Context: Cancel leave allocation\n"
+"                Database ID: %s\n"
+"                Problem: Leave already exist for this allocation\n"
+"                Solution: Cancel leave request\n"
+"                "
+msgstr ""
+"\n"
+"                Konteks: Membatalkan alokasi cuti\n"
+"                ID Basis Data: %s\n"
+"                Masalah: Cuti sudah ada untuk alokasi ini\n"
+"                Solusi: Batalkan permohonan cuti\n"
+"                "
+
+#. module: ssi_hr_holiday
+#: code:addons/ssi_hr_holiday/models/hr_leave_allocation.py:0
+#, python-format
+msgid ""
+"\n"
+"                Context: Change date start or date end on leave request\n"
+"                Database ID: %s\n"
+"                Problem: There are other leave(s) allocation that overlap\n"
+"                Solution: Change date start and date end\n"
+"                "
+msgstr ""
+"\n"
+"                Konteks: Mengubah tanggal mulai atau tanggal selesai pada permohonan cuti\n"
+"                ID Basis Data: %s\n"
+"                Masalah: Ada alokasi cuti lain yang tumpang tindih\n"
+"                Solusi: Ubah tanggal mulai dan tanggal selesai\n"
+"                "
+
+#. module: ssi_hr_holiday
+#: code:addons/ssi_hr_holiday/models/hr_leave.py:0
+#, python-format
+msgid ""
+"\n"
+"                Context: Change date start or date end on leave request\n"
+"                Database ID: %s\n"
+"                Problem: There are other leave(s) that overlap\n"
+"                Solution: Change date start and date end\n"
+"                "
+msgstr ""
+"\n"
+"                Konteks: Mengubah tanggal mulai atau tanggal selesai pada permohonan cuti\n"
+"                ID Basis Data: %s\n"
+"                Masalah: Ada cuti lain yang tumpang tindih\n"
+"                Solusi: Ubah tanggal mulai dan tanggal selesai\n"
+"                "
+
+#. module: ssi_hr_holiday
+#: code:addons/ssi_hr_holiday/models/hr_leave.py:0
+#, python-format
+msgid ""
+"\n"
+"                Context: Change type or number of days on leave request\n"
+"                Database ID: %s\n"
+"                Problem: Number of days exceed %s\n"
+"                Solution: Reduce number of days so it is less or equal than %s\n"
+"                "
+msgstr ""
+"\n"
+"                Konteks: Mengubah jenis atau jumlah hari pada permohonan cuti\n"
+"                ID Basis Data: %s\n"
+"                Masalah: Jumlah hari melebihi %s\n"
+"                Solusi: Kurangi jumlah hari agar kurang dari atau sama dengan %s\n"
+"                "
+
+#. module: ssi_hr_holiday
+#: code:addons/ssi_hr_holiday/models/hr_leave.py:0
+#, python-format
+msgid ""
+"\n"
+"                Context: Create Leave Request\n"
+"                Database ID: %s\n"
+"                Problem: Timesheet not found for employee %s\n"
+"                Solution: Create Timesheet\n"
+"                "
+msgstr ""
+"\n"
+"                Konteks: Membuat Permohonan Cuti\n"
+"                ID Basis Data: %s\n"
+"                Masalah: Lembar Waktu tidak ditemukan untuk karyawan %s\n"
+"                Solusi: Buat Lembar Waktu\n"
+"                "
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__name
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__name
+msgid "# Document"
+msgstr "No. Dokumen"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__leave_allocation_id
+msgid "# Leave Allocation"
+msgstr "# Alokasi Cuti"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__sheet_id
+msgid "# Timesheet"
+msgstr "# Lembar Waktu"
+
+#. module: ssi_hr_holiday
+#: model:base.automation,name:ssi_hr_holiday.leave_allocation_done
+#: model:ir.actions.server,name:ssi_hr_holiday.leave_allocation_action_done
+msgid "Action Done"
+msgstr "Tindakan Selesai"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__message_needaction
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__message_needaction
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__message_needaction
+msgid "Action Needed"
+msgstr "Perlu Tindakan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__active_approval_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__active_approval_ids
+msgid "Active Approvals"
+msgstr "Persetujuan Aktif"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__active_approver_partner_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__active_approver_partner_ids
+msgid "Active Partners"
+msgstr "Mitra Aktif"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__active_approver_user_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__active_approver_user_ids
+msgid "Active Users"
+msgstr "Pengguna Aktif"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__activity_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__activity_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__activity_state
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__activity_state
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_hr_holiday
+#: model:res.groups,name:ssi_hr_holiday.leave_all_group
+#: model:res.groups,name:ssi_hr_holiday.leave_allocation_all_group
+msgid "All"
+msgstr "Semua"
+
+#. module: ssi_hr_holiday
+#: model:res.groups,name:ssi_hr_holiday.leave_allocation_direct_all_subordinate_group
+#: model:res.groups,name:ssi_hr_holiday.leave_direct_all_subordinate_group
+msgid "All Subordinate"
+msgstr "Semua Bawahan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__allowed_policy_template_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__allowed_policy_template_ids
+msgid "Allowed Policy Templates"
+msgstr "Templat Kebijakan yang Diizinkan"
+
+#. module: ssi_hr_holiday
+#: model:hr.leave_type,name:ssi_hr_holiday.demo_leave_type1
+msgid "Annual Leave - (test)"
+msgstr "Cuti Tahunan - (uji)"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__apply_limit_per_request
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_type_view_search
+msgid "Apply Limit Per Request"
+msgstr "Terapkan Batas Per Permohonan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__approval_template_id
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__approval_template_id
+msgid "Approval Configuration"
+msgstr "Konfigurasi Persetujuan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__approval_template_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__approval_template_id
+msgid "Approval Template"
+msgstr "Templat Persetujuan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__approval_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__approval_ids
+msgid "Approvals"
+msgstr "Persetujuan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__approve_ok
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__approve_ok
+msgid ""
+"Approve policy\n"
+"\n"
+"* If active user can see and execute 'Approve' button"
+msgstr ""
+"Kebijakan setujui\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Setujui'"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__approved
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__approved
+msgid "Approved"
+msgstr "Disetujui"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__num_of_days_available
+msgid "Available Days"
+msgstr "Hari Tersedia"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__approve_ok
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__approve_ok
+msgid "Can Approve"
+msgstr "Dapat Menyetujui"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__cancel_ok
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__cancel_ok
+msgid "Can Cancel"
+msgstr "Dapat Membatalkan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__confirm_ok
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__confirm_ok
+msgid "Can Confirm"
+msgstr "Dapat Mengonfirmasi"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__done_ok
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__done_ok
+msgid "Can Finished"
+msgstr "Dapat Diselesaikan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__manual_number_ok
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__manual_number_ok
+msgid "Can Input Manual Document Number"
+msgstr "Dapat Memasukkan Nomor Dokumen Manual"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__reject_ok
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__reject_ok
+msgid "Can Reject"
+msgstr "Dapat Menolak"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__restart_ok
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__restart_ok
+msgid "Can Restart"
+msgstr "Dapat Memulai Ulang"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__restart_approval_ok
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__restart_approval_ok
+msgid "Can Restart Approval"
+msgstr "Dapat Memulai Ulang Persetujuan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__open_ok
+msgid "Can Start"
+msgstr "Dapat Memulai"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__terminate_ok
+msgid "Can Terminate"
+msgstr "Dapat Menghentikan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__can_be_extended
+msgid "Can be Extended"
+msgstr "Dapat Diperpanjang"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__cancel_reason_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__cancel_reason_id
+msgid "Cancel Reason"
+msgstr "Alasan Pembatalan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__cancel_ok
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__cancel_ok
+msgid ""
+"Cancel policy\n"
+"\n"
+"* If active user can see and execute 'Cancel' button"
+msgstr ""
+"Kebijakan batal\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Batal'"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields.selection,name:ssi_hr_holiday.selection__hr_leave__state__cancel
+#: model:ir.model.fields.selection,name:ssi_hr_holiday.selection__hr_leave_allocation__state__cancel
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__code
+msgid "Code"
+msgstr "Kode"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__company_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__company_id
+#: model:res.groups,name:ssi_hr_holiday.leave_allocation_company_group
+#: model:res.groups,name:ssi_hr_holiday.leave_company_group
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__company_partner_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__company_partner_id
+msgid "Company Partner"
+msgstr "Mitra Perusahaan"
+
+#. module: ssi_hr_holiday
+#: model:res.groups,name:ssi_hr_holiday.leave_allocation_company_child_group
+#: model:res.groups,name:ssi_hr_holiday.leave_company_child_group
+msgid "Company and All Child Companies"
+msgstr "Perusahaan dan Semua Anak Perusahaan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__company_id
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__company_id
+msgid ""
+"Company that own the document\n"
+"\n"
+"* Automatically filled with user's company.\n"
+"  Default company can be changed"
+msgstr ""
+"Perusahaan pemilik dokumen\n"
+"\n"
+"* Terisi otomatis dengan perusahaan pengguna.\n"
+"  Perusahaan bawaan dapat diubah"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__confirm_ok
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__confirm_ok
+msgid ""
+"Confirm policy\n"
+"\n"
+"* If active user can see and execute 'Confirm' button"
+msgstr ""
+"Kebijakan konfirmasi\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Konfirmasi'"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__create_date
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__create_date
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__date_end
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__date_end
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_allocation_view_search
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_view_search
+msgid "Date End"
+msgstr "Tanggal Selesai"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__date_extended
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_allocation_view_search
+msgid "Date Extended"
+msgstr "Tanggal Perpanjangan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__date_start
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__date_start
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_allocation_view_search
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_view_search
+msgid "Date Start"
+msgstr "Tanggal Mulai"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__department_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__department_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_allocation_view_search
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_view_search
+msgid "Department"
+msgstr "Departemen"
+
+#. module: ssi_hr_holiday
+#: model:res.groups,name:ssi_hr_holiday.leave_allocation_direct_subordinate_group
+#: model:res.groups,name:ssi_hr_holiday.leave_direct_subordinate_group
+msgid "Direct Subordinate"
+msgstr "Bawahan Langsung"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__display_name
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__display_name
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__display_name
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_timesheet__display_name
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_timesheet_attendance_schedule__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields.selection,name:ssi_hr_holiday.selection__hr_leave__state__done
+#: model:ir.model.fields.selection,name:ssi_hr_holiday.selection__hr_leave_allocation__state__done
+msgid "Done"
+msgstr "Selesai"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__done_ok
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__done_ok
+msgid ""
+"Done policy\n"
+"\n"
+"* If active user can see and execute 'Done' button"
+msgstr ""
+"Kebijakan selesai\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Selesai'"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields.selection,name:ssi_hr_holiday.selection__hr_leave__state__draft
+#: model:ir.model.fields.selection,name:ssi_hr_holiday.selection__hr_leave_allocation__state__draft
+msgid "Draft"
+msgstr "Draf"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__leave_duration
+msgid "Duration"
+msgstr "Durasi"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__employee_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__employee_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_allocation_view_search
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_view_search
+msgid "Employee"
+msgstr "Karyawan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__employee_partner_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__employee_partner_id
+msgid "Employee Partner"
+msgstr "Mitra Karyawan"
+
+#. module: ssi_hr_holiday
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_view_tree
+msgid "End date"
+msgstr "Tanggal selesai"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__employee_partner_id
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__employee_partner_id
+msgid ""
+"Enter here the private address of the employee, not the one linked to your "
+"company."
+msgstr "Masukkan di sini alamat pribadi karyawan, bukan alamat yang terhubung dengan perusahaan Anda."
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__exclude_public_holiday
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_type_view_search
+msgid "Exclude Public Holiday"
+msgstr "Kecualikan Hari Libur Nasional"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__exclude_rest_day
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_type_view_search
+msgid "Exclude Rest Day"
+msgstr "Kecualikan Hari Istirahat"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__activity_type_icon
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__activity_type_icon
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_type__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome, mis. fa-tasks"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__note
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr "Catatan bebas yang dilampirkan pada dokumen, digunakan untuk keterangan atau informasi tambahan terkait transaksi."
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_timesheet__id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_timesheet_attendance_schedule__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__activity_exception_icon
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__activity_exception_icon
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_type__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menandai aktivitas pengecualian."
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__message_needaction
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__message_unread
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__message_needaction
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__message_unread
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_type__message_needaction
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_type__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__message_has_error
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__message_has_error
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_type__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan mengalami kesalahan pengiriman."
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields.selection,name:ssi_hr_holiday.selection__hr_leave_allocation__state__open
+msgid "In Progress"
+msgstr "Dalam Proses"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__message_is_follower
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__message_is_follower
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__job_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__job_id
+msgid "Job Position"
+msgstr "Jabatan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave____last_update
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation____last_update
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type____last_update
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_timesheet____last_update
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_timesheet_attendance_schedule____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__write_date
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__write_date
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_hr_holiday
+#: code:addons/ssi_hr_holiday/models/hr_timesheet.py:0
+#: model:ir.module.category,name:ssi_hr_holiday.hr_leave_data_ownership_module_category
+#: model:ir.module.category,name:ssi_hr_holiday.hr_leave_module_category
+#, python-format
+msgid "Leave"
+msgstr "Cuti"
+
+#. module: ssi_hr_holiday
+#: model:ir.model,name:ssi_hr_holiday.model_hr_leave_allocation
+#: model:ir.module.category,name:ssi_hr_holiday.hr_leave_allocation_data_ownership_module_category
+#: model:ir.module.category,name:ssi_hr_holiday.hr_leave_allocation_module_category
+msgid "Leave Allocation"
+msgstr "Alokasi Cuti"
+
+#. module: ssi_hr_holiday
+#: model:ir.actions.act_window,name:ssi_hr_holiday.hr_leave_allocation_action
+#: model:ir.ui.menu,name:ssi_hr_holiday.menu_hr_leave_allocation
+msgid "Leave Allocations"
+msgstr "Alokasi Cuti"
+
+#. module: ssi_hr_holiday
+#: model:ir.actions.act_window,name:ssi_hr_holiday.hr_leave_type_action
+#: model:ir.model,name:ssi_hr_holiday.model_hr_leave_type
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__type_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__type_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__name
+#: model:ir.ui.menu,name:ssi_hr_holiday.hr_leave_type_menu
+#: model:res.groups,name:ssi_hr_holiday.hr_leave_type_group
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_allocation_view_search
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_view_search
+msgid "Leave Type"
+msgstr "Jenis Cuti"
+
+#. module: ssi_hr_holiday
+#: model:ir.actions.act_window,name:ssi_hr_holiday.hr_leave_action
+#: model:ir.model,name:ssi_hr_holiday.model_hr_leave
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__leave_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_timesheet__leave_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_timesheet_attendance_schedule__leave_ids
+#: model:ir.ui.menu,name:ssi_hr_holiday.menu_hr_leave
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_allocation_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_timesheet_view_leave_form
+msgid "Leaves"
+msgstr "Cuti"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__limit_per_request
+msgid "Limit Per Request"
+msgstr "Batas Per Permohonan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__manager_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__manager_id
+msgid "Manager"
+msgstr "Manajer"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__manual_number_ok
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__manual_number_ok
+msgid ""
+"Manual number assignment policy\n"
+"\n"
+"* If active user can edit document number"
+msgstr ""
+"Kebijakan penetapan nomor manual\n"
+"\n"
+"* Jika pengguna aktif dapat mengubah nomor dokumen"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_type__active
+msgid ""
+"Master data status\n"
+"\n"
+"* Inactive data can not be selected when creating new transaction\n"
+"* Transaction with inactive master data can still be viewed\n"
+"* Set master data as inactive if master data no longger needed,\n"
+"but master data already used on transaction"
+msgstr ""
+"Status data master\n"
+"\n"
+"* Data tidak aktif tidak dapat dipilih saat membuat transaksi baru\n"
+"* Transaksi dengan data master tidak aktif masih dapat dilihat\n"
+"* Jadikan data master tidak aktif jika data master tidak lagi diperlukan,\n"
+"tetapi data master sudah dipakai pada transaksi"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_type__code
+msgid ""
+"Master data unique identifier.\n"
+"\n"
+"* Fill with '/' if You do not need unique identifier\n"
+"* Click 'Generate Code' button to automatically assign code.\n"
+"  Sequence template mush be set to perform this action\n"
+"  Only master data with '/' code will be assign automatic code"
+msgstr ""
+"Pengenal unik data master.\n"
+"\n"
+"* Isi dengan '/' jika Anda tidak memerlukan pengenal unik\n"
+"* Klik tombol 'Buat Kode' untuk menetapkan kode secara otomatis.\n"
+"  Templat urutan harus diatur untuk melakukan tindakan ini\n"
+"  Hanya data master dengan kode '/' yang akan mendapat kode otomatis"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__message_has_error
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__message_has_error
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__message_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__message_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__need_allocation
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_type_view_search
+msgid "Need Allocation"
+msgstr "Perlu Alokasi"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__need_validation
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__need_validation
+msgid "Need Validation"
+msgstr "Perlu Validasi"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__activity_summary
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__activity_summary
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__activity_type_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__activity_type_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__next_approval_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__next_approval_ids
+msgid "Next Approvals"
+msgstr "Persetujuan Berikutnya"
+
+#. module: ssi_hr_holiday
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_view_tree
+msgid "No Of Days"
+msgstr "Jumlah Hari"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__note
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__note
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__number_of_days
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__number_of_days
+msgid "Number of Days"
+msgstr "Jumlah Hari"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah kesalahan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__message_needaction_counter
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__message_needaction_counter
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_type__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__message_has_error_counter
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__message_has_error_counter
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_type__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__message_unread_counter
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__message_unread_counter
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_type__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__company_partner_id
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+"Mitra (res.partner) yang terhubung dengan perusahaan dokumen\n"
+"\n"
+"* Otomatis mengikuti 'company_id.partner_id'.\n"
+"* Digunakan untuk pelaporan/pencetakan dokumen yang memerlukan mitra tingkat\n"
+"  perusahaan, bukan mitra pengguna penanggung jawab."
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__num_of_days_planned
+msgid "Plannned Days"
+msgstr "Hari Direncanakan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__policy_template_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__policy_template_id
+msgid "Policy Template"
+msgstr "Templat Kebijakan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__reject_ok
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__reject_ok
+msgid ""
+"Reject policy\n"
+"\n"
+"* If active user can see and execute 'Reject' button"
+msgstr ""
+"Kebijakan tolak\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Tolak'"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__rejected
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__rejected
+#: model:ir.model.fields.selection,name:ssi_hr_holiday.selection__hr_leave__state__reject
+#: model:ir.model.fields.selection,name:ssi_hr_holiday.selection__hr_leave_allocation__state__reject
+msgid "Rejected"
+msgstr "Ditolak"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__user_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__user_id
+msgid "Responsible"
+msgstr "Penanggung Jawab"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__activity_user_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__activity_user_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna Penanggung Jawab"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__restart_approval_ok
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__restart_approval_ok
+msgid ""
+"Restart approval policy\n"
+"\n"
+"* If active user can see and execute 'Restart Approval' button"
+msgstr ""
+"Kebijakan mulai ulang persetujuan\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Mulai Ulang Persetujuan'"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__restart_ok
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__restart_ok
+msgid ""
+"Restart policy\n"
+"\n"
+"* If active user can see and execute 'Restart' button"
+msgstr ""
+"Kebijakan mulai ulang\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Mulai Ulang'"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__reviewer_id
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__reviewer_id
+msgid "Reviewer"
+msgstr "Pemeriksa"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__schedule_ids
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_view_form
+msgid "Schedules"
+msgstr "Jadwal"
+
+#. module: ssi_hr_holiday
+#: model:hr.leave_type,name:ssi_hr_holiday.demo_leave_type2
+msgid "Sick Leaves - (test)"
+msgstr "Cuti Sakit - (uji)"
+
+#. module: ssi_hr_holiday
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_view_tree
+msgid "Start Date"
+msgstr "Tanggal mulai"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__open_ok
+msgid ""
+"Start policy\n"
+"\n"
+"* If active user can see and execute 'Start' button"
+msgstr ""
+"Kebijakan mulai\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Mulai'"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__state
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__state
+msgid "State"
+msgstr "Status"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__activity_state
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__activity_state
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_type__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tanggal jatuh tempo sudah terlewat\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Direncanakan: Aktivitas mendatang."
+
+#. module: ssi_hr_holiday
+#: model:ir.actions.server,name:ssi_hr_holiday.ir_cron_terminate_allocation_ir_actions_server
+#: model:ir.cron,cron_name:ssi_hr_holiday.ir_cron_terminate_allocation
+#: model:ir.cron,name:ssi_hr_holiday.ir_cron_terminate_allocation
+msgid "Terminate Expired Allocation"
+msgstr "Akhiri Alokasi Kedaluwarsa"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__terminate_reason_id
+msgid "Terminate Reason"
+msgstr "Alasan Penghentian"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__terminate_ok
+msgid ""
+"Terminate policy\n"
+"\n"
+"* If active user can see and execute 'Terminate' button"
+msgstr ""
+"Kebijakan penghentian\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Hentikan'"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields.selection,name:ssi_hr_holiday.selection__hr_leave_allocation__state__terminate
+msgid "Terminated"
+msgstr "Dihentikan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model,name:ssi_hr_holiday.model_hr_timesheet
+msgid "Timesheet"
+msgstr "Lembar Waktu"
+
+#. module: ssi_hr_holiday
+#: model:ir.model,name:ssi_hr_holiday.model_hr_timesheet_attendance_schedule
+msgid "Timesheet Attendance Schedule"
+msgstr "Jadwal Absensi Lembar Waktu"
+
+#. module: ssi_hr_holiday
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_allocation_view_tree
+msgid "Total Available Days"
+msgstr "Total Hari Tersedia"
+
+#. module: ssi_hr_holiday
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_allocation_view_tree
+msgid "Total Number of Days"
+msgstr "Total Jumlah Hari"
+
+#. module: ssi_hr_holiday
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_allocation_view_tree
+msgid "Total Plannned Days"
+msgstr "Total Hari Direncanakan"
+
+#. module: ssi_hr_holiday
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_allocation_view_tree
+msgid "Total Used Days"
+msgstr "Total Hari Terpakai"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__name
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__name
+msgid ""
+"Transaction/document number\n"
+"\n"
+"* Unique indentifer of transaction\n"
+"* Leave '/' to automatically generate number\n"
+"* Change '/' into any number/identifier to manually assign number.\n"
+"  Manual number assignment can be done in 'Draft' state\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign number.\n"
+"* Transaction with number other than '/' can not be deleted."
+msgstr ""
+"Nomor transaksi/dokumen\n"
+"\n"
+"* Pengenal unik transaksi\n"
+"* Biarkan '/' untuk membuat nomor secara otomatis\n"
+"* Ubah '/' menjadi nomor/pengenal apa pun untuk menetapkan nomor secara manual.\n"
+"  Penetapan nomor manual dapat dilakukan pada status 'Draf'\n"
+"  Hanya pengguna dengan kebijakan 'Dapat Memasukkan Nomor Dokumen Manual' yang dapat menetapkan nomor secara manual.\n"
+"* Transaksi dengan nomor selain '/' tidak dapat dihapus."
+
+#. module: ssi_hr_holiday
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_allocation_view_tree
+#: model_terms:ir.ui.view,arch_db:ssi_hr_holiday.hr_leave_view_tree
+msgid "Type"
+msgstr "Jenis"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_type__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada catatan."
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__message_unread
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__message_unread
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__message_unread
+msgid "Unread Messages"
+msgstr "Pesan yang Belum Dibaca"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan yang Belum Dibaca"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__num_of_days_used
+msgid "Used Days"
+msgstr "Hari Terpakai"
+
+#. module: ssi_hr_holiday
+#: model:res.groups,name:ssi_hr_holiday.hr_leave_allocation_user_group
+#: model:res.groups,name:ssi_hr_holiday.hr_leave_user_group
+msgid "User"
+msgstr "Pengguna"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__user_id
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__user_id
+msgid ""
+"User that responsible for document\n"
+"\n"
+"* Create user can be different with responsible user\n"
+"* Automatically filled with user that initiate document creation.\n"
+"  Default responsible can be changed."
+msgstr ""
+"Pengguna yang bertanggung jawab atas dokumen\n"
+"\n"
+"* Pengguna pembuat dapat berbeda dengan pengguna penanggung jawab\n"
+"* Terisi otomatis dengan pengguna yang memulai pembuatan dokumen.\n"
+"  Penanggung jawab bawaan dapat diubah."
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__reviewer_id
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__reviewer_id
+msgid ""
+"User that responsible to review document\n"
+"\n"
+"* Unless it configured to approve reviewer does not equal to approver"
+msgstr ""
+"Pengguna yang bertanggung jawab memeriksa dokumen\n"
+"\n"
+"* Kecuali dikonfigurasi untuk menyetujui, pemeriksa tidak sama dengan penyetuju"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__active_approver_user_ids
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__active_approver_user_ids
+msgid "Users that can approve/reject document"
+msgstr "Pengguna yang dapat menyetujui/menolak dokumen"
+
+#. module: ssi_hr_holiday
+#: model:res.groups,name:ssi_hr_holiday.hr_leave_allocation_validator_group
+#: model:res.groups,name:ssi_hr_holiday.hr_leave_validator_group
+msgid "Validator"
+msgstr "Validator"
+
+#. module: ssi_hr_holiday
+#: model:res.groups,name:ssi_hr_holiday.hr_leave_allocation_viewer_group
+#: model:res.groups,name:ssi_hr_holiday.hr_leave_viewer_group
+msgid "Viewer"
+msgstr "Peninjau"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields.selection,name:ssi_hr_holiday.selection__hr_leave__state__confirm
+#: model:ir.model.fields.selection,name:ssi_hr_holiday.selection__hr_leave_allocation__state__confirm
+msgid "Waiting for Approval"
+msgstr "Menunggu Persetujuan"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave__website_message_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_allocation__website_message_ids
+#: model:ir.model.fields,field_description:ssi_hr_holiday.field_hr_leave_type__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__website_message_ids
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__website_message_ids
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_type__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_hr_holiday
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave__state
+#: model:ir.model.fields,help:ssi_hr_holiday.field_hr_leave_allocation__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
+msgstr ""
+"Status alur kerja dokumen\n"
+"\n"
+"* 'draft' adalah satu-satunya status dasar yang disediakan mixin ini.\n"
+"* Status lain (mis. confirmed, done, cancel) ditambahkan oleh modul mixin\n"
+"  turunan (seperti mixin confirm/done/cancel) melalui 'selection_add'."
