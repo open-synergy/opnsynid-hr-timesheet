@@ -1,0 +1,70 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_work_log_expense_work_log
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_work_log_expense_work_log
+#: model:ir.model.fields,field_description:ssi_work_log_expense_work_log.field_work_log_expense__allowed_analytic_account_ids
+msgid "Allowed Analytic Accounts"
+msgstr "Akun Analitik yang Diizinkan"
+
+#. module: ssi_work_log_expense_work_log
+#: model:ir.model.fields,field_description:ssi_work_log_expense_work_log.field_work_log_expense__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_work_log_expense_work_log
+#: model:ir.model.fields,field_description:ssi_work_log_expense_work_log.field_work_log_expense__excess_work
+msgid "Excess Work"
+msgstr "Kelebihan Pekerjaan"
+
+#. module: ssi_work_log_expense_work_log
+#: model:ir.model.fields,field_description:ssi_work_log_expense_work_log.field_work_log_expense__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_work_log_expense_work_log
+#: model:ir.model.fields,field_description:ssi_work_log_expense_work_log.field_work_log_expense____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_work_log_expense_work_log
+#: model:ir.model.fields,field_description:ssi_work_log_expense_work_log.field_work_log_expense__remaining_work
+msgid "Remaining Work"
+msgstr "Sisa Pekerjaan"
+
+#. module: ssi_work_log_expense_work_log
+#: model:ir.model.fields,field_description:ssi_work_log_expense_work_log.field_work_log_expense__total_work
+msgid "Total Work"
+msgstr "Total Pekerjaan"
+
+#. module: ssi_work_log_expense_work_log
+#: model:ir.model.fields,field_description:ssi_work_log_expense_work_log.field_work_log_expense__work_estimation
+msgid "Work Estimation"
+msgstr "Estimasi Pekerjaan"
+
+#. module: ssi_work_log_expense_work_log
+#: model:ir.model.fields,field_description:ssi_work_log_expense_work_log.field_work_log_expense__work_log_analytic_account_id
+msgid "Work Log Analytic Account"
+msgstr "Akun Analitik Log Kerja"
+
+#. module: ssi_work_log_expense_work_log
+#: model:ir.model,name:ssi_work_log_expense_work_log.model_work_log_expense
+msgid "Work Log Expense"
+msgstr "Pengeluaran Log Kerja"
+
+#. module: ssi_work_log_expense_work_log
+#: model:ir.model.fields,field_description:ssi_work_log_expense_work_log.field_work_log_expense__work_log_ids
+msgid "Work Logs"
+msgstr "Log Kerja"
