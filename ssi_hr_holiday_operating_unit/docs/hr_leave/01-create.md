@@ -1,6 +1,6 @@
 # Create Leave
 
-> **Module:** ssi_hr_holiday_operating_unit
+> **Module:** `ssi_hr_holiday_operating_unit`
 >
 > **Extends:** ssi_hr_holiday — model `hr.leave`, aksi `01-create`
 
