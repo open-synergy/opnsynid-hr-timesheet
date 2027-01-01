@@ -1,6 +1,6 @@
 # Approve Leave Allocation Request Batch
 
-> **Module:** ssi_hr_leave_allocation_request_batch_documenso_signing
+> **Module:** `ssi_hr_leave_allocation_request_batch_documenso_signing`
 >
 > **Extends:** ssi_hr_leave_allocation_request_batch — model
 > `hr.leave_allocation_request_batch`, aksi `05-approve`
