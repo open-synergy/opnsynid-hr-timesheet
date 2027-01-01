@@ -1,6 +1,6 @@
 # Approve Leave
 
-> **Module:** ssi_hr_holiday_documenso_signing
+> **Module:** `ssi_hr_holiday_documenso_signing`
 >
 > **Extends:** ssi_hr_holiday — model `hr.leave`, aksi `05-approve`
 
