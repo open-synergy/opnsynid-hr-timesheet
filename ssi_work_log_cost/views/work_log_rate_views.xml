@@ -87,6 +87,12 @@
                         <field name="product_id" />
                         <field name="pricelist_id" />
                     </tree>
+                    <form>
+                        <group name="general_rate_1">
+                            <field name="product_id" />
+                            <field name="pricelist_id" />
+                        </group>
+                    </form>
                 </field>
             </page>
           </xpath>
