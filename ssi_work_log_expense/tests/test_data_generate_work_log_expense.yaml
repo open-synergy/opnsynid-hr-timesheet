@@ -1,0 +1,116 @@
+scenarios:
+  - name: "Generate Work Log Expense - user group may create the wizard"
+    steps:
+      - step: "Search expense account"
+        action: "search"
+        model: "account.account"
+        domain: []
+        save_as: "expense_account"
+        limit: 1
+        order: "id asc"
+
+      - step: "Search journal"
+        action: "search"
+        model: "account.journal"
+        domain: []
+        save_as: "journal"
+        limit: 1
+        order: "id asc"
+
+      - step: "Create expense type"
+        action: "create"
+        model: "work_log_expense_type"
+        save_as: "expense_type"
+        values:
+          name: "Wizard Access Type GWLE01"
+          code: "GWLE01"
+          accrue_account_id: "REC: expense_account.id"
+          journal_id: "REC: journal.id"
+
+      - step: "Create user"
+        action: "create"
+        model: "res.users"
+        save_as: "wizard_user"
+        values:
+          name: "Wizard User GWLE01"
+          login: "gwle_user"
+          groups_id:
+            [
+              [
+                6,
+                0,
+                [
+                  "REF: base.group_user",
+                  "REF: ssi_work_log_expense.work_log_expense_user_group",
+                ],
+              ],
+            ]
+
+      - step: "Create wizard as that user"
+        action: "create"
+        model: "generate_work_log_expense"
+        as_user: "wizard_user"
+        values:
+          type_id: "REC: expense_type.id"
+          date_start: "2027-01-01"
+          date_end: "2027-01-31"
+          date: "2027-01-31"
+        save_as: "wizard"
+
+      - step: "Assert wizard created"
+        action: "assert"
+        target: "wizard"
+        as_user: "wizard_user"
+        asserts:
+          id:
+            type: "value"
+            operator: "is_truthy"
+
+  - name: "Generate Work Log Expense - plain internal user is rejected"
+    steps:
+      - step: "Search expense account"
+        action: "search"
+        model: "account.account"
+        domain: []
+        save_as: "expense_account"
+        limit: 1
+        order: "id asc"
+
+      - step: "Search journal"
+        action: "search"
+        model: "account.journal"
+        domain: []
+        save_as: "journal"
+        limit: 1
+        order: "id asc"
+
+      - step: "Create expense type"
+        action: "create"
+        model: "work_log_expense_type"
+        save_as: "expense_type"
+        values:
+          name: "Wizard Access Type GWLE02"
+          code: "GWLE02"
+          accrue_account_id: "REC: expense_account.id"
+          journal_id: "REC: journal.id"
+
+      - step: "Create user"
+        action: "create"
+        model: "res.users"
+        save_as: "wizard_user"
+        values:
+          name: "Wizard User GWLE02"
+          login: "gwle_plain"
+          groups_id: [[6, 0, ["REF: base.group_user"]]]
+
+      - step: "Create wizard as that user"
+        action: "create"
+        model: "generate_work_log_expense"
+        as_user: "wizard_user"
+        values:
+          type_id: "REC: expense_type.id"
+          date_start: "2027-01-01"
+          date_end: "2027-01-31"
+          date: "2027-01-31"
+        expect_error:
+          type: "AccessError"

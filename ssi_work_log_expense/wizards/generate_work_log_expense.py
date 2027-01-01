@@ -6,6 +6,12 @@ from odoo import api, fields, models
 
 
 class GenerateWorkLogExpense(models.TransientModel):
+    """Generate work log expense documents in bulk.
+
+    One ``work_log_expense`` is created for every employee who has done
+    work logs, not yet expensed, within the selected period.
+    """
+
     _name = "generate_work_log_expense"
     _description = "Generate Work Log Expense"
 
@@ -34,13 +40,23 @@ class GenerateWorkLogExpense(models.TransientModel):
 
     @api.model
     def _default_type_id(self):
+        """Return the expense type the wizard was opened from.
+
+        :return: ``active_id`` from the context, or ``False``
+        """
         return self.env.context.get("active_id", False)
 
     def action_confirm(self):
+        """Generate the expense documents for every wizard record.
+
+        The generation runs with ``sudo``; access is controlled by the
+        ACL of the wizard itself.
+        """
         for wizard in self.sudo():
             wizard._generate_data()
 
     def _generate_data(self):
+        """Create one expense for each employee with matching work logs."""
         self.ensure_one()
         WorkLog = self.env["hr.work_log"]
         employees = WorkLog.search(self._prepare_populate_domain()).mapped(
@@ -50,6 +66,12 @@ class GenerateWorkLogExpense(models.TransientModel):
             self._create_work_log_expense(employee)
 
     def _prepare_populate_domain(self):
+        """Build the ``hr.work_log`` search domain of the wizard.
+
+        Extension point to narrow or widen the work logs considered.
+
+        :return: domain of done and not yet expensed work logs
+        """
         self.ensure_one()
         result = [
             ("date", ">=", self.date_start),
@@ -76,6 +98,10 @@ class GenerateWorkLogExpense(models.TransientModel):
         return result
 
     def _create_work_log_expense(self, employee):
+        """Create and populate the expense document of one employee.
+
+        :param employee: ``hr.employee`` record
+        """
         self.ensure_one()
         Expense = self.env["work_log_expense"]
         data = self._prepare_work_log_expense_data(employee)
@@ -83,6 +109,13 @@ class GenerateWorkLogExpense(models.TransientModel):
         expense.action_populate()
 
     def _prepare_work_log_expense_data(self, employee):
+        """Build the ``work_log_expense`` values for one employee.
+
+        Extension point to add values in another module.
+
+        :param employee: ``hr.employee`` record
+        :return: dict of ``work_log_expense`` values
+        """
         self.ensure_one()
         return {
             "employee_id": employee.id,
