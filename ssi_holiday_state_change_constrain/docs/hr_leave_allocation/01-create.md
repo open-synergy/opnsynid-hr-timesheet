@@ -1,6 +1,6 @@
 # Create Leave Allocation
 
-> **Module:** ssi_holiday_state_change_constrain
+> **Module:** `ssi_holiday_state_change_constrain`
 >
 > **Extends:** ssi_hr_holiday — model `hr.leave_allocation`, aksi `01-create`
 
