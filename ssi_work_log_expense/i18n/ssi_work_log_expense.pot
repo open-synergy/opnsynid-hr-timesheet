@@ -919,8 +919,3 @@ msgid ""
 "* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
 "  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
-
-#. module: ssi_work_log_expense
-#: model_terms:ir.ui.view,arch_db:ssi_work_log_expense.generate_work_log_expense_view_form
-msgid "or"
-msgstr ""
