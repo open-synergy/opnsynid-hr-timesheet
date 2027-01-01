@@ -7,11 +7,12 @@ msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
 "Last-Translator: \n"
-"Language-Team: \n"
+"Language-Team: Indonesian <https://tutur.undagi.io/projects/opnsynid-hr-"
+"timesheet-14/ssi_work_log_expense/id/>\n"
+"Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Language: id\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #. module: ssi_work_log_expense
@@ -416,7 +417,9 @@ msgstr "Mitra Karyawan"
 msgid ""
 "Enter here the private address of the employee, not the one linked to your "
 "company."
-msgstr "Masukkan di sini alamat pribadi karyawan, bukan alamat yang terhubung dengan perusahaan Anda."
+msgstr ""
+"Masukkan di sini alamat pribadi karyawan, bukan alamat yang terhubung dengan "
+"perusahaan Anda."
 
 #. module: ssi_work_log_expense
 #: model:ir.model.fields,field_description:ssi_work_log_expense.field_work_log_expense__message_follower_ids
@@ -447,7 +450,9 @@ msgstr "Ikon Font Awesome, mis. fa-tasks"
 msgid ""
 "Free-form note attached to the document, used for any additional remarks or "
 "information related to the transaction."
-msgstr "Catatan bebas yang dilampirkan pada dokumen, digunakan untuk keterangan atau informasi tambahan terkait transaksi."
+msgstr ""
+"Catatan bebas yang dilampirkan pada dokumen, digunakan untuk keterangan atau "
+"informasi tambahan terkait transaksi."
 
 #. module: ssi_work_log_expense
 #: model_terms:ir.ui.view,arch_db:ssi_work_log_expense.work_log_expense_type_view_form
@@ -707,7 +712,8 @@ msgstr ""
 "Mitra (res.partner) yang terhubung dengan perusahaan dokumen\n"
 "\n"
 "* Otomatis mengikuti 'company_id.partner_id'.\n"
-"* Digunakan untuk pelaporan/pencetakan dokumen yang memerlukan mitra tingkat\n"
+"* Digunakan untuk pelaporan/pencetakan dokumen yang memerlukan mitra "
+"tingkat\n"
 "  perusahaan, bukan mitra pengguna penanggung jawab."
 
 #. module: ssi_work_log_expense
@@ -766,7 +772,8 @@ msgid ""
 msgstr ""
 "Kebijakan mulai ulang persetujuan\n"
 "\n"
-"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Mulai Ulang Persetujuan'"
+"* Jika pengguna aktif dapat melihat dan menjalankan tombol 'Mulai Ulang "
+"Persetujuan'"
 
 #. module: ssi_work_log_expense
 #: model:ir.model.fields,help:ssi_work_log_expense.field_work_log_expense__restart_ok
@@ -823,16 +830,19 @@ msgid ""
 "* Leave '/' to automatically generate number\n"
 "* Change '/' into any number/identifier to manually assign number.\n"
 "  Manual number assignment can be done in 'Draft' state\n"
-"  Only user with 'Can Manualy Assign Number' policy can manually assign number.\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign "
+"number.\n"
 "* Transaction with number other than '/' can not be deleted."
 msgstr ""
 "Nomor transaksi/dokumen\n"
 "\n"
 "* Pengenal unik transaksi\n"
 "* Biarkan '/' untuk membuat nomor secara otomatis\n"
-"* Ubah '/' menjadi nomor/pengenal apa pun untuk menetapkan nomor secara manual.\n"
+"* Ubah '/' menjadi nomor/pengenal apa pun untuk menetapkan nomor secara "
+"manual.\n"
 "  Penetapan nomor manual dapat dilakukan pada status 'Draf'\n"
-"  Hanya pengguna dengan kebijakan 'Dapat Memasukkan Nomor Dokumen Manual' yang dapat menetapkan nomor secara manual.\n"
+"  Hanya pengguna dengan kebijakan 'Dapat Memasukkan Nomor Dokumen Manual' "
+"yang dapat menetapkan nomor secara manual.\n"
 "* Transaksi dengan nomor selain '/' tidak dapat dihapus."
 
 #. module: ssi_work_log_expense
@@ -888,7 +898,8 @@ msgid ""
 msgstr ""
 "Pengguna yang bertanggung jawab memeriksa dokumen\n"
 "\n"
-"* Kecuali dikonfigurasi untuk menyetujui, pemeriksa tidak sama dengan penyetuju"
+"* Kecuali dikonfigurasi untuk menyetujui, pemeriksa tidak sama dengan "
+"penyetuju"
 
 #. module: ssi_work_log_expense
 #: model:ir.model.fields,help:ssi_work_log_expense.field_work_log_expense__active_approver_user_ids
@@ -991,7 +1002,5 @@ msgstr ""
 "* Status lain (mis. confirmed, done, cancel) ditambahkan oleh modul mixin\n"
 "  turunan (seperti mixin confirm/done/cancel) melalui 'selection_add'."
 
-#. module: ssi_work_log_expense
-#: model_terms:ir.ui.view,arch_db:ssi_work_log_expense.generate_work_log_expense_view_form
-msgid "or"
-msgstr "atau"
+#~ msgid "or"
+#~ msgstr "atau"
