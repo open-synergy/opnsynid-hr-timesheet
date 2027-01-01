@@ -50,3 +50,9 @@ class TestWorkLogCost(YamlTransactionCase):
 
         not_found = model.name_search("zzqx-no-such-rate")
         self.assertFalse(not_found)
+
+        ids = [item[0] for item in model.name_search("")]
+        self.assertIn(general_rate.id, ids)
+
+        excluded = model.name_search("Test Product Name Search", operator="not ilike")
+        self.assertNotIn(general_rate.id, [item[0] for item in excluded])

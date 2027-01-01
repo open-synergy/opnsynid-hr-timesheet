@@ -57,8 +57,8 @@ class WorkLogRateGeneralRate(models.Model):
         """
         Search by rate number, product name or pricelist name.
 
-        Empty terms and negative operators fall back to the default
-        search.
+        An empty term applies only ``args``. The default search is never
+        called because this model has no ``_rec_name``.
 
         :param str name: Text typed by the user.
         :param list args: Additional search domain.
@@ -67,21 +67,18 @@ class WorkLogRateGeneralRate(models.Model):
         :param int name_get_uid: User used to check access rights.
         :return: Ids of the matching records.
         """
-        if not name or operator in expression.NEGATIVE_TERM_OPERATORS:
-            return super()._name_search(
-                name,
-                args=args,
-                operator=operator,
-                limit=limit,
-                name_get_uid=name_get_uid,
+        domain = []
+        if name:
+            combine = expression.OR
+            if operator in expression.NEGATIVE_TERM_OPERATORS:
+                combine = expression.AND
+            domain = combine(
+                [
+                    [("rate_id.name", operator, name)],
+                    [("product_id.name", operator, name)],
+                    [("pricelist_id.name", operator, name)],
+                ]
             )
-        domain = [
-            "|",
-            "|",
-            ("rate_id.name", operator, name),
-            ("product_id.name", operator, name),
-            ("pricelist_id.name", operator, name),
-        ]
         return self._search(
             expression.AND([domain, args or []]),
             limit=limit,
