@@ -31,6 +31,7 @@ scenarios:
         target: "rate"
         method: "action_confirm"
         as_user: "base.user_admin"
+        refresh: true
         context:
           bypass_policy_check: true
         asserts:
@@ -49,3 +50,64 @@ scenarios:
           state:
             type: "value"
             expected: "ready"
+
+  - name: "Work Log Rate - General Rate display name and full read"
+    steps:
+      - step: "Create employee"
+        action: "create"
+        model: "hr.employee"
+        save_as: "employee"
+        values:
+          name: "Test Employee General Rate"
+
+      - step: "Create product"
+        action: "create"
+        model: "product.product"
+        save_as: "product"
+        values:
+          name: "Test Product General Rate"
+
+      - step: "Create pricelist"
+        action: "create"
+        model: "product.pricelist"
+        save_as: "pricelist"
+        values:
+          name: "Test Pricelist General Rate"
+
+      - step: "Create work log rate (draft)"
+        action: "create"
+        model: "work_log_rate"
+        save_as: "rate"
+        values:
+          employee_id: "REC: employee.id"
+          date: 2024-01-01
+          date_start: 2024-01-01
+
+      - step: "Create general rate"
+        action: "create"
+        model: "work_log_rate.general_rate"
+        save_as: "general_rate"
+        values:
+          rate_id: "REC: rate.id"
+          product_id: "REC: product.id"
+          pricelist_id: "REC: pricelist.id"
+
+      - step: "Read all fields of the rate without a field list"
+        action: "call"
+        target: "rate"
+        method: "read"
+        refresh: true
+        asserts:
+          ready_ok:
+            type: "value"
+            expected: false
+
+      - step: "Assert general rate display name"
+        action: "assert"
+        target: "general_rate"
+        asserts:
+          display_name:
+            type: "value"
+            expected: >-
+              EVAL: '%s - %s' % (registry['rate'].display_name,
+              registry['product'].display_name)

@@ -4,8 +4,18 @@
 
 from odoo import api, fields, models
 
+from odoo.addons.ssi_decorator import ssi_decorator
+
 
 class WorkLogRate(models.Model):
+    """
+    Work log rate of an employee for a period of time.
+
+    The document follows the confirm, approval, ready, open and done
+    workflow and holds the general rates applied to the work logs of
+    the employee.
+    """
+
     _name = "work_log_rate"
     _inherit = [
         "mixin.employee_document",
@@ -115,12 +125,19 @@ class WorkLogRate(models.Model):
         readonly=True,
     )
 
+    @ssi_decorator.insert_on_form_view()
+    def _insert_form_element(self, view_arch):
+        if self._automatically_insert_view_element:
+            view_arch = self._reconfigure_statusbar_visible(view_arch)
+        return view_arch
+
     @api.model
     def _get_policy_field(self):
         res = super(WorkLogRate, self)._get_policy_field()
         policy_field = [
             "confirm_ok",
             "approve_ok",
+            "ready_ok",
             "open_ok",
             "done_ok",
             "cancel_ok",
@@ -133,6 +150,13 @@ class WorkLogRate(models.Model):
         return res
 
     def get_work_log_rate(self, product):
+        """
+        Return the general rate of this document for a product.
+
+        :param product: ``product.product`` record to look up.
+        :return: First matching ``work_log_rate.general_rate`` record,
+            or ``False`` when the document has none for the product.
+        """
         self.ensure_one()
         result = False
         Detail = self.env["work_log_rate.general_rate"]
