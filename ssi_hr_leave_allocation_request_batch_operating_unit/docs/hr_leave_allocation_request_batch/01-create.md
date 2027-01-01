@@ -1,6 +1,6 @@
 # Create Leave Allocation Request Batch
 
-> **Module:** ssi_hr_leave_allocation_request_batch_operating_unit
+> **Module:** `ssi_hr_leave_allocation_request_batch_operating_unit`
 >
 > **Extends:** ssi_hr_leave_allocation_request_batch — model
 > `hr.leave_allocation_request_batch`, aksi `01-create`
